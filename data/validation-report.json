@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-12T13:27:47.855Z",
+  "generatedAt": "2026-08-12T14:08:24.906Z",
   "rosterAsOf": "2026-08-09",
   "statisticsSeason": "2025-26",
   "contractSeason": "2026-27",
@@ -7,15 +7,17 @@
     "rostersAndContracts": "Spotrac-derived local export",
     "traditionalAndAdvancedStatistics": "NBA Stats via nba_api local export",
     "gamesStartedSupplement": "Basketball-Reference-derived local export matched by NBA ID",
-    "incomingRookieClassification": "https://www.nba.com/news/2026-nba-draft-order"
+    "incomingRookieClassification": "https://www.nba.com/news/2026-nba-draft-order",
+    "restrictedFreeAgents": "https://www.spotrac.com/nba/free-agents/_/year/2026/status/available"
   },
   "counts": {
     "teamsLoaded": 30,
-    "playersLoaded": 520,
-    "expansionEligiblePlayers": 396,
+    "playersLoaded": 523,
+    "expansionEligiblePlayers": 399,
     "incomingRookiesExcluded": 50,
-    "playersWithNbaIds": 436,
-    "playersWithStats": 436,
+    "restrictedFreeAgentsIncluded": 3,
+    "playersWithNbaIds": 439,
+    "playersWithStats": 439,
     "playersWithContracts": 433,
     "unmatchedPlayers": 84,
     "duplicateStableIds": 0,

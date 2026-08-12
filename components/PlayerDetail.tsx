@@ -1,6 +1,13 @@
 "use client";
 
-import { contractStatusLabel, formatCurrency, formatNumber, formatPct } from "@/lib/formatters";
+import {
+  contractStatusLabel,
+  formatContractTerm,
+  formatCurrency,
+  formatNumber,
+  formatPlayerSalary,
+  formatPct,
+} from "@/lib/formatters";
 import type { Player } from "@/types";
 
 interface PlayerDetailProps {
@@ -76,7 +83,7 @@ export function PlayerDetail({ player, disabledReason, onSelect, onClose }: Play
 
       <section className="detail-section contract-section">
         <header><span>CONTRACT</span><small>{contractStatusLabel[player.contract.status]}</small></header>
-        <div className="contract-summary"><strong>{formatCurrency(player.contract.currentSalary)}</strong><span>{player.contract.yearsRemaining} YEAR{player.contract.yearsRemaining === 1 ? "" : "S"} REMAINING</span></div>
+        <div className="contract-summary"><strong>{formatPlayerSalary(player)}</strong><span>{formatContractTerm(player).toUpperCase()}</span></div>
         <div className="contract-schedule">
           {player.contract.schedule.filter((year) => year.salary > 0).map((year) => (
             <div key={year.season}><span>{year.season}{year.option !== "NONE" ? ` · ${year.option} OPTION` : ""}</span><strong>{formatCurrency(year.salary)}</strong></div>

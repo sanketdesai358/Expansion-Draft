@@ -26,9 +26,21 @@ const sourcePaths = {
     "nba-contract-value-analyzer/public/data/players.json",
   ),
   incomingRookies: path.join(projectRoot, "data/incoming-rookies-2026.json"),
+  currentFreeAgents: path.join(
+    workspaceRoot,
+    "pacers-strategy-board/lib/data/current-free-agents.json",
+  ),
 };
 
-const [rosters, totalsRaw, advancedRaw, per100Raw, referenceStats, incomingRookieReference] = await Promise.all(
+const [
+  rosters,
+  totalsRaw,
+  advancedRaw,
+  per100Raw,
+  referenceStats,
+  incomingRookieReference,
+  currentFreeAgentReference,
+] = await Promise.all(
   Object.values(sourcePaths).map(async (sourcePath) =>
     JSON.parse(await readFile(sourcePath, "utf8")),
   ),
@@ -182,6 +194,15 @@ function per100Stats(row) {
   };
 }
 
+function inferredDepthRole(total, reference) {
+  const games = Number(total?.GP) || 0;
+  const minutesPerGame = games > 0 ? Number(total.MIN) / games : 0;
+  const gamesStarted = Number(reference?.stats?.gs) || 0;
+  if ((games > 0 && gamesStarted >= games / 2) || minutesPerGame >= 28) return "STARTER";
+  if (minutesPerGame >= 15) return "ROTATION";
+  return "RESERVE";
+}
+
 const players = [];
 for (const team of rosters) {
   for (const rosterPlayer of team.players) {
@@ -250,6 +271,56 @@ for (const team of rosters) {
   }
 }
 
+const restrictedFreeAgents = currentFreeAgentReference.players.filter(
+  (player) => player.type === "RFA",
+);
+for (const freeAgent of restrictedFreeAgents) {
+  const total = matchStats(freeAgent);
+  const nbaPlayerId = total ? Number(total.PLAYER_ID) : null;
+  const advanced = nbaPlayerId ? advancedById.get(nbaPlayerId) : null;
+  const per100 = nbaPlayerId ? per100ById.get(nbaPlayerId) : null;
+  const reference = nbaPlayerId ? referenceById.get(nbaPlayerId) : null;
+  const team = rosters.find((rosterTeam) => rosterTeam.code === freeAgent.previousTeam);
+  const dataQualityNotes = [
+    "Restricted free agent with no assigned 2026-27 salary. Under the historical rule, a selected RFA becomes unrestricted.",
+  ];
+  if (!nbaPlayerId) dataQualityNotes.push("NBA player ID and prior-season statistics unmatched.");
+
+  players.push({
+    id: nbaPlayerId ? `nba:${nbaPlayerId}` : `spotrac:${freeAgent.spotracId}`,
+    nbaPlayerId,
+    spotracId: freeAgent.spotracId,
+    idSource: nbaPlayerId ? "nba" : "spotrac",
+    name: freeAgent.name,
+    teamCode: freeAgent.previousTeam,
+    teamName: team?.name ?? freeAgent.previousTeam,
+    position: freeAgent.position,
+    eligiblePositions: eligiblePositions(freeAgent.position),
+    age: Math.floor(Number(freeAgent.age)),
+    height: null,
+    rosterStatus: "STANDARD",
+    depthRole: inferredDepthRole(total, reference),
+    contract: {
+      currentSeason,
+      currentSalary: 0,
+      yearsRemaining: 0,
+      status: "restricted-free-agent",
+      type: `Restricted Free Agent · ${freeAgent.rights} rights`,
+      freeAgencyYear: currentSeason,
+      schedule: [],
+    },
+    traditionalStats: traditionalStats(total, reference),
+    advancedStats: advancedStats(advanced),
+    per36Stats: per36Stats(total),
+    per100Stats: per100Stats(per100),
+    incomingRookie: false,
+    expansionEligible: true,
+    eligibilityNote: "Restricted free agent eligible under the historical expansion rule set.",
+    statsSourceTeam: total?.TEAM_ABBREVIATION ?? null,
+    dataQualityNotes,
+  });
+}
+
 players.sort((a, b) => a.teamCode.localeCompare(b.teamCode) || a.name.localeCompare(b.name));
 
 const teams = rosters.map((team) => ({
@@ -275,12 +346,16 @@ const validation = {
     traditionalAndAdvancedStatistics: "NBA Stats via nba_api local export",
     gamesStartedSupplement: "Basketball-Reference-derived local export matched by NBA ID",
     incomingRookieClassification: incomingRookieReference.source,
+    restrictedFreeAgents: currentFreeAgentReference.sourceUrl,
   },
   counts: {
     teamsLoaded: teams.length,
     playersLoaded: players.length,
     expansionEligiblePlayers: players.filter((player) => player.expansionEligible).length,
     incomingRookiesExcluded: players.filter((player) => player.incomingRookie).length,
+    restrictedFreeAgentsIncluded: players.filter(
+      (player) => player.contract.status === "restricted-free-agent",
+    ).length,
     playersWithNbaIds: players.filter((player) => player.nbaPlayerId !== null).length,
     playersWithStats: players.filter((player) => player.traditionalStats !== null).length,
     playersWithContracts: players.filter((player) => player.contract.currentSalary > 0).length,

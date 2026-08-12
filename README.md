@@ -2,7 +2,7 @@
 
 An interactive, factual NBA expansion-draft simulator. Users control protection lists, explore current contracts and 2025-26 statistics, and make every roster decision themselves. The default scenario occurs before the 2026 NBA Draft, so the incoming rookie class is excluded.
 
-The default protection scenario uses curated lists for Atlanta, Boston, Brooklyn, Charlotte, Chicago, and Cleveland. The remaining teams use the transparent roster-role, minutes, contract-years, and age heuristic.
+The default protection scenario uses curated lists for Atlanta, Boston, Brooklyn, Charlotte, Chicago, Cleveland, and Dallas. The remaining teams use the transparent roster-role, minutes, contract-years, and age heuristic.
 
 ## Local development
 
@@ -18,6 +18,7 @@ pnpm dev
 - Traditional and advanced statistics: 2025-26 NBA regular season, sourced from local NBA Stats / `nba_api` exports.
 - Rosters and contracts: 2026-27 Spotrac-derived local export, roster date August 9, 2026.
 - Stable identifiers: NBA player IDs where verified; unmatched records retain a namespaced Spotrac ID and remain in the validation report.
+- Restricted free agents: current RFAs are included under the historical rule set with no assigned 2026-27 salary; selecting one makes the player unrestricted.
 - No valuation fields, grades, rankings, player recommendations, or team projections are imported or generated.
 
 Run `pnpm data:build` to refresh generated app data from the neighboring NBA projects and `pnpm data:validate` to audit the result.

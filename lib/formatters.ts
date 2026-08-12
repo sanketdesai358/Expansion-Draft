@@ -33,6 +33,22 @@ export const contractStatusLabel: Record<Player["contract"]["status"], string> =
   unknown: "Status unverified",
 };
 
+export function formatPlayerSalary(player: Player) {
+  if (
+    player.contract.status === "restricted-free-agent" ||
+    player.contract.status === "unrestricted-free-agent"
+  ) {
+    return "—";
+  }
+  return formatCurrency(player.contract.currentSalary);
+}
+
+export function formatContractTerm(player: Player) {
+  if (player.contract.status === "restricted-free-agent") return "RFA";
+  if (player.contract.status === "unrestricted-free-agent") return "UFA";
+  return `${player.contract.yearsRemaining} yr${player.contract.yearsRemaining === 1 ? "" : "s"}`;
+}
+
 export function broadPosition(player: Player): "Guards" | "Wings" | "Bigs" {
   const positions = player.eligiblePositions;
   if (

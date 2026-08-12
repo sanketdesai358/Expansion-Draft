@@ -34,6 +34,12 @@ for (const player of players) {
   if (player.incomingRookie && player.expansionEligible) {
     errors.push(`Incoming rookie marked expansion eligible: ${player.id}`);
   }
+  if (
+    player.contract.status === "restricted-free-agent" &&
+    !player.expansionEligible
+  ) {
+    errors.push(`Restricted free agent marked ineligible: ${player.id}`);
+  }
   if (player.traditionalStats?.season !== "2025-26") {
     if (player.traditionalStats) errors.push(`Wrong statistics season: ${player.id}`);
   }
@@ -48,6 +54,7 @@ if (errors.length) {
   console.log(`Players With Contracts: ${players.filter((player) => player.contract.currentSalary > 0).length}`);
   console.log(`Players With Stats: ${players.filter((player) => player.traditionalStats).length}`);
   console.log(`Incoming Rookies Excluded: ${players.filter((player) => player.incomingRookie).length}`);
+  console.log(`Restricted Free Agents Included: ${players.filter((player) => player.contract.status === "restricted-free-agent" && player.expansionEligible).length}`);
   console.log(`Unmatched Players: ${players.filter((player) => player.nbaPlayerId === null).length}`);
   console.log("Duplicate Stable IDs: 0");
 }

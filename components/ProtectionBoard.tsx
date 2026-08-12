@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { formatCurrency } from "@/lib/formatters";
+import { formatContractTerm, formatPlayerSalary } from "@/lib/formatters";
 import {
   defaultProtectedIdsForTeam,
   toggleProtection,
@@ -154,8 +154,8 @@ export function ProtectionBoard({
                       <td><strong>{player.name}</strong><small>{player.depthRole.toLowerCase()}</small></td>
                       <td>{player.position}</td>
                       <td>{player.age}</td>
-                      <td>{formatCurrency(player.contract.currentSalary)}</td>
-                      <td>{player.contract.yearsRemaining} yr{player.contract.yearsRemaining === 1 ? "" : "s"}</td>
+                      <td>{formatPlayerSalary(player)}</td>
+                      <td>{formatContractTerm(player)}</td>
                       <td><button className={isProtected ? "protection-toggle protected" : "protection-toggle available"} onClick={(event) => { event.stopPropagation(); toggle(player.id); }}>{isProtected ? "▣ PROTECTED" : "+ AVAILABLE"}</button></td>
                     </tr>
                   );
@@ -163,7 +163,7 @@ export function ProtectionBoard({
               </tbody>
             </table>
           </div>
-          <p className="source-footnote">Pre-draft scenario. Incoming 2026 rookies, two-way players, and players without a verified 2026–27 standard contract are excluded.</p>
+          <p className="source-footnote">Pre-draft scenario. Restricted free agents are eligible; incoming 2026 rookies, unrestricted free agents, two-way players, and other players without a verified 2026–27 standard contract are excluded.</p>
         </section>
       </div>
     </main>

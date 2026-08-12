@@ -260,7 +260,7 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
             <div className="board-rule"><span>PROTECTED / TEAM</span><strong>08</strong></div>
             <div className="board-rule"><span>MAX LOSS / TEAM</span><strong>01</strong></div>
             <div className="board-rule"><span>MIN. SELECTIONS</span><strong>14</strong></div>
-            <div className="board-footer">PRE-DRAFT POOL · INCOMING ROOKIES EXCLUDED</div>
+            <div className="board-footer">PRE-DRAFT POOL · RFAS INCLUDED · INCOMING ROOKIES EXCLUDED</div>
           </div>
         </section>
 
@@ -288,8 +288,8 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
             <article className="scenario-card scenario-featured">
               <div className="scenario-label">QUICK START · RECOMMENDED</div>
               <h2>Generate protected lists</h2>
-              <p>We&apos;ve created a default protection scenario so you can start drafting immediately. Six manually set teams use curated lists; the other teams use declared roster role, minutes, age, and contract years.</p>
-              <ul><li>Eight protected players per team</li><li>At least one eligible player exposed</li><li>Incoming 2026 rookies excluded</li><li>Every protection can be changed</li></ul>
+              <p>We&apos;ve created a default protection scenario so you can start drafting immediately. Seven manually set teams use curated lists; the other teams use declared roster role, minutes, age, and contract years.</p>
+              <ul><li>Eight protected players per team</li><li>At least one eligible player exposed</li><li>Restricted free agents included</li><li>Incoming 2026 rookies excluded</li><li>Every protection can be changed</li></ul>
               <button className="button button-primary button-wide" onClick={() => enterDraft(defaultProtections)}>START WITH DEFAULT PROTECTIONS →</button>
               <button className="text-button" onClick={() => { setProtectedByTeam(defaultProtections); setPhase("protections"); }}>REVIEW &amp; EDIT FIRST</button>
             </article>
@@ -301,7 +301,7 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
               <button className="button button-outline button-wide" onClick={() => { setProtectedByTeam(emptyProtectionMap(teams)); setPhase("protections"); }}>OPEN PROTECTION BOARD →</button>
             </article>
           </div>
-          <aside className="rules-note"><span>HISTORICAL MODE · PRE-DRAFT</span><p>{HISTORICAL_EXPANSION_RULES.disclaimer} This scenario occurs before the 2026 NBA Draft, so its incoming class is not part of the player pool.</p><details><summary>What is not confirmed?</summary><ul>{RULE_UNCERTAINTIES.map((item) => <li key={item}>{item}</li>)}</ul></details></aside>
+          <aside className="rules-note"><span>HISTORICAL MODE · PRE-DRAFT</span><p>{HISTORICAL_EXPANSION_RULES.disclaimer} This scenario occurs before the 2026 NBA Draft, so its incoming class is not part of the player pool. Restricted free agents are included; under the historical rule, a selected RFA becomes unrestricted.</p><details><summary>What is not confirmed?</summary><ul>{RULE_UNCERTAINTIES.map((item) => <li key={item}>{item}</li>)}</ul></details></aside>
         </section>
       </main>
     );

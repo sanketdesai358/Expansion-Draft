@@ -3,8 +3,10 @@
 import { useMemo } from "react";
 import {
   broadPosition,
+  formatContractTerm,
   formatCurrency,
   formatNumber,
+  formatPlayerSalary,
   formatPct,
 } from "@/lib/formatters";
 import { calculateAverageAge, calculateRosterSalary } from "@/lib/salaryCalculations";
@@ -87,14 +89,14 @@ export function FinalRoster({
         <div className="lineup-heading"><span>DEPTH BOARD</span><h2>STARTERS</h2><p>Players are placed in the first eligible open slot for organization only.</p></div>
         <div className="starter-grid">
           {starters.map(({ slot, player }) => (
-            <article key={slot}><span className="starter-slot">{slot}</span>{player ? <><div className="starter-monogram">{player.name.split(" ").map((part) => part[0]).slice(0, 2).join("")}</div><h3>{player.name}</h3><p>{player.teamCode} · AGE {player.age}</p><strong>{formatCurrency(player.contract.currentSalary)}</strong><div><span>{formatNumber(player.traditionalStats?.ppg)} PTS</span><span>{formatNumber(player.traditionalStats?.rpg)} REB</span><span>{formatNumber(player.traditionalStats?.apg)} AST</span></div></> : <div className="open-starter">OPEN</div>}</article>
+            <article key={slot}><span className="starter-slot">{slot}</span>{player ? <><div className="starter-monogram">{player.name.split(" ").map((part) => part[0]).slice(0, 2).join("")}</div><h3>{player.name}</h3><p>{player.teamCode} · AGE {player.age}</p><strong>{formatPlayerSalary(player)}</strong><div><span>{formatNumber(player.traditionalStats?.ppg)} PTS</span><span>{formatNumber(player.traditionalStats?.rpg)} REB</span><span>{formatNumber(player.traditionalStats?.apg)} AST</span></div></> : <div className="open-starter">OPEN</div>}</article>
           ))}
         </div>
       </section>
 
       <section className="final-roster-table-section">
         <div className="lineup-heading"><span>FULL ROSTER</span><h2>BENCH &amp; ADDITIONAL PLAYERS</h2></div>
-        <div className="final-table-wrap"><table className="final-table"><thead><tr><th>PICK</th><th>PLAYER</th><th>FROM</th><th>POS</th><th>AGE</th><th>SALARY</th><th>YRS</th><th>MPG</th><th>PTS</th><th>REB</th><th>AST</th><th>TS%</th></tr></thead><tbody>{bench.map((player) => <tr key={player.id}><td>{history.find((pick) => pick.playerId === player.id)?.pick ?? "—"}</td><td><strong>{player.name}</strong></td><td>{player.teamCode}</td><td>{player.position}</td><td>{player.age}</td><td>{formatCurrency(player.contract.currentSalary)}</td><td>{player.contract.yearsRemaining}</td><td>{formatNumber(player.traditionalStats?.mpg)}</td><td>{formatNumber(player.traditionalStats?.ppg)}</td><td>{formatNumber(player.traditionalStats?.rpg)}</td><td>{formatNumber(player.traditionalStats?.apg)}</td><td>{formatPct(player.advancedStats?.tsPct)}</td></tr>)}</tbody></table></div>
+        <div className="final-table-wrap"><table className="final-table"><thead><tr><th>PICK</th><th>PLAYER</th><th>FROM</th><th>POS</th><th>AGE</th><th>SALARY</th><th>YRS</th><th>MPG</th><th>PTS</th><th>REB</th><th>AST</th><th>TS%</th></tr></thead><tbody>{bench.map((player) => <tr key={player.id}><td>{history.find((pick) => pick.playerId === player.id)?.pick ?? "—"}</td><td><strong>{player.name}</strong></td><td>{player.teamCode}</td><td>{player.position}</td><td>{player.age}</td><td>{formatPlayerSalary(player)}</td><td>{formatContractTerm(player)}</td><td>{formatNumber(player.traditionalStats?.mpg)}</td><td>{formatNumber(player.traditionalStats?.ppg)}</td><td>{formatNumber(player.traditionalStats?.rpg)}</td><td>{formatNumber(player.traditionalStats?.apg)}</td><td>{formatPct(player.advancedStats?.tsPct)}</td></tr>)}</tbody></table></div>
       </section>
 
       <section className="run-it-back"><p className="eyebrow"><span /> NEW SCENARIO</p><h2>RUN IT BACK</h2><p>Draft a different roster from the same player pool, or start with a new protection scenario.</p><div><button className="button button-primary button-large" onClick={onRedraft}>KEEP PROTECTIONS, REDRAFT →</button><button className="button button-light button-large" onClick={onStartOver}>NEW EXPANSION DRAFT</button></div></section>

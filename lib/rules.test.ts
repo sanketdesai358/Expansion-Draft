@@ -151,6 +151,16 @@ describe("protection rules", () => {
         "Sam Merrill",
         "Tyrese Proctor",
       ],
+      DAL: [
+        "Cooper Flagg",
+        "Daniel Gafford",
+        "Dereck Lively II",
+        "Kyrie Irving",
+        "Max Christie",
+        "Naji Marshall",
+        "PJ Washington",
+        "Santi Aldama",
+      ],
     };
 
     for (const [teamCode, names] of Object.entries(expectedNames)) {
@@ -186,6 +196,25 @@ describe("protection rules", () => {
     const result = getPlayerEligibility(rookie, HISTORICAL_EXPANSION_RULES);
     expect(result.eligible).toBe(false);
     expect(result.reason).toMatch(/before the NBA Draft/);
+  });
+
+  it("includes the current restricted free agents", () => {
+    const restrictedFreeAgents = currentPlayers.filter(
+      (currentPlayer) => currentPlayer.contract.status === "restricted-free-agent",
+    );
+
+    expect(restrictedFreeAgents.map(({ name }) => name).sort()).toEqual([
+      "Bennedict Mathurin",
+      "Jalen Duren",
+      "Peyton Watson",
+    ]);
+    expect(
+      restrictedFreeAgents.every(
+        (currentPlayer) =>
+          currentPlayer.expansionEligible &&
+          getPlayerEligibility(currentPlayer, HISTORICAL_EXPANSION_RULES).eligible,
+      ),
+    ).toBe(true);
   });
 });
 

@@ -12572,6 +12572,89 @@
     "dataQualityNotes": []
   },
   {
+    "id": "nba:1631212",
+    "nbaPlayerId": 1631212,
+    "spotracId": "78138",
+    "idSource": "nba",
+    "name": "Peyton Watson",
+    "teamCode": "DEN",
+    "teamName": "Denver Nuggets",
+    "position": "SG",
+    "eligiblePositions": [
+      "SG"
+    ],
+    "age": 23,
+    "height": null,
+    "rosterStatus": "STANDARD",
+    "depthRole": "STARTER",
+    "contract": {
+      "currentSeason": "2026-27",
+      "currentSalary": 0,
+      "yearsRemaining": 0,
+      "status": "restricted-free-agent",
+      "type": "Restricted Free Agent · Bird rights",
+      "freeAgencyYear": "2026-27",
+      "schedule": []
+    },
+    "traditionalStats": {
+      "season": "2025-26",
+      "gp": 54,
+      "gs": null,
+      "mpg": 29.6,
+      "ppg": 14.6,
+      "rpg": 4.9,
+      "apg": 2.1,
+      "spg": 0.9,
+      "bpg": 1.1,
+      "tov": 1.7,
+      "fga": 10.8,
+      "threePa": 3.6,
+      "fta": 3.5,
+      "fgPct": 0.491,
+      "threePct": 0.411,
+      "ftPct": 0.73
+    },
+    "advancedStats": {
+      "tsPct": 0.594,
+      "efgPct": 0.56,
+      "usgPct": 0.204,
+      "astPct": 0.096,
+      "astTo": 1.19,
+      "rebPct": 0.083,
+      "orebPct": 0.033,
+      "drebPct": 0.127,
+      "tovPct": 0.107,
+      "offRating": 123.7,
+      "defRating": 117.6,
+      "netRating": 6.2,
+      "pie": 0.087,
+      "pace": 99.5
+    },
+    "per36Stats": {
+      "pts": 17.8,
+      "reb": 5.9,
+      "ast": 2.5,
+      "stl": 1.1,
+      "blk": 1.4,
+      "tov": 2.1
+    },
+    "per100Stats": {
+      "pts": 23.9,
+      "reb": 8,
+      "ast": 3.4,
+      "stl": 1.5,
+      "blk": 1.8,
+      "tov": 2.8
+    },
+    "incomingRookie": false,
+    "expansionEligible": true,
+    "eligibilityNote": "Restricted free agent eligible under the historical expansion rule set.",
+    "statsSourceTeam": "DEN",
+    "dataQualityNotes": [
+      "Restricted free agent with no assigned 2026-27 salary. Under the historical rule, a selected RFA becomes unrestricted."
+    ]
+  },
+  {
     "id": "nba:1642461",
     "nbaPlayerId": 1642461,
     "spotracId": "95438",
@@ -13878,6 +13961,89 @@
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
     "dataQualityNotes": []
+  },
+  {
+    "id": "nba:1631105",
+    "nbaPlayerId": 1631105,
+    "spotracId": "78116",
+    "idSource": "nba",
+    "name": "Jalen Duren",
+    "teamCode": "DET",
+    "teamName": "Detroit Pistons",
+    "position": "C",
+    "eligiblePositions": [
+      "C"
+    ],
+    "age": 22,
+    "height": null,
+    "rosterStatus": "STANDARD",
+    "depthRole": "STARTER",
+    "contract": {
+      "currentSeason": "2026-27",
+      "currentSalary": 0,
+      "yearsRemaining": 0,
+      "status": "restricted-free-agent",
+      "type": "Restricted Free Agent · Bird rights",
+      "freeAgencyYear": "2026-27",
+      "schedule": []
+    },
+    "traditionalStats": {
+      "season": "2025-26",
+      "gp": 70,
+      "gs": null,
+      "mpg": 28.2,
+      "ppg": 19.5,
+      "rpg": 10.5,
+      "apg": 2,
+      "spg": 0.8,
+      "bpg": 0.8,
+      "tov": 1.9,
+      "fga": 11.5,
+      "threePa": 0,
+      "fta": 6.1,
+      "fgPct": 0.65,
+      "threePct": 0,
+      "ftPct": 0.747
+    },
+    "advancedStats": {
+      "tsPct": 0.688,
+      "efgPct": 0.65,
+      "usgPct": 0.231,
+      "astPct": 0.104,
+      "astTo": 1.06,
+      "rebPct": 0.182,
+      "orebPct": 0.132,
+      "drebPct": 0.23,
+      "tovPct": 0.103,
+      "offRating": 120,
+      "defRating": 108.2,
+      "netRating": 11.8,
+      "pie": 0.177,
+      "pace": 100.8
+    },
+    "per36Stats": {
+      "pts": 24.9,
+      "reb": 13.4,
+      "ast": 2.5,
+      "stl": 1,
+      "blk": 1.1,
+      "tov": 2.4
+    },
+    "per100Stats": {
+      "pts": 32.9,
+      "reb": 17.8,
+      "ast": 3.3,
+      "stl": 1.4,
+      "blk": 1.4,
+      "tov": 3.1
+    },
+    "incomingRookie": false,
+    "expansionEligible": true,
+    "eligibilityNote": "Restricted free agent eligible under the historical expansion rule set.",
+    "statsSourceTeam": "DET",
+    "dataQualityNotes": [
+      "Restricted free agent with no assigned 2026-27 salary. Under the historical rule, a selected RFA becomes unrestricted."
+    ]
   },
   {
     "id": "nba:1629750",
@@ -19298,6 +19464,89 @@
     "dataQualityNotes": [
       "NBA player ID and prior-season statistics unmatched.",
       "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
+    ]
+  },
+  {
+    "id": "nba:1631097",
+    "nbaPlayerId": 1631097,
+    "spotracId": "78115",
+    "idSource": "nba",
+    "name": "Bennedict Mathurin",
+    "teamCode": "LAC",
+    "teamName": "LA Clippers",
+    "position": "SG",
+    "eligiblePositions": [
+      "SG"
+    ],
+    "age": 24,
+    "height": null,
+    "rosterStatus": "STANDARD",
+    "depthRole": "STARTER",
+    "contract": {
+      "currentSeason": "2026-27",
+      "currentSalary": 0,
+      "yearsRemaining": 0,
+      "status": "restricted-free-agent",
+      "type": "Restricted Free Agent · Bird rights",
+      "freeAgencyYear": "2026-27",
+      "schedule": []
+    },
+    "traditionalStats": {
+      "season": "2025-26",
+      "gp": 54,
+      "gs": null,
+      "mpg": 30,
+      "ppg": 17.6,
+      "rpg": 5.4,
+      "apg": 2.4,
+      "spg": 0.8,
+      "bpg": 0.2,
+      "tov": 2.2,
+      "fga": 12.5,
+      "threePa": 4.4,
+      "fta": 6.2,
+      "fgPct": 0.43,
+      "threePct": 0.315,
+      "ftPct": 0.869
+    },
+    "advancedStats": {
+      "tsPct": 0.575,
+      "efgPct": 0.485,
+      "usgPct": 0.246,
+      "astPct": 0.123,
+      "astTo": 1.09,
+      "rebPct": 0.088,
+      "orebPct": 0.034,
+      "drebPct": 0.142,
+      "tovPct": 0.11,
+      "offRating": 111.4,
+      "defRating": 115.3,
+      "netRating": -3.9,
+      "pie": 0.105,
+      "pace": 101.2
+    },
+    "per36Stats": {
+      "pts": 21.1,
+      "reb": 6.5,
+      "ast": 2.9,
+      "stl": 1,
+      "blk": 0.3,
+      "tov": 2.6
+    },
+    "per100Stats": {
+      "pts": 27.8,
+      "reb": 8.6,
+      "ast": 3.8,
+      "stl": 1.3,
+      "blk": 0.4,
+      "tov": 3.5
+    },
+    "incomingRookie": false,
+    "expansionEligible": true,
+    "eligibilityNote": "Restricted free agent eligible under the historical expansion rule set.",
+    "statsSourceTeam": "LAC",
+    "dataQualityNotes": [
+      "Restricted free agent with no assigned 2026-27 salary. Under the historical rule, a selected RFA becomes unrestricted."
     ]
   },
   {

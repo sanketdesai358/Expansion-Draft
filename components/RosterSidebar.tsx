@@ -1,7 +1,13 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { broadPosition, formatCurrency, formatNumber, formatPct } from "@/lib/formatters";
+import {
+  broadPosition,
+  formatCurrency,
+  formatNumber,
+  formatPlayerSalary,
+  formatPct,
+} from "@/lib/formatters";
 import { calculateAverageAge, calculateRosterSalary } from "@/lib/salaryCalculations";
 import type { ExpansionTeam, Player } from "@/types";
 
@@ -39,7 +45,7 @@ export function RosterSidebar({ team, players, onOpenPlayer, onUndo, onFinish }:
           <div className="empty-roster"><span>01</span><h3>YOUR FIRST PICK</h3><p>Select any available player. Their former team will then reach its historical loss limit.</p></div>
         ) : view === "list" ? (
           (Object.entries(groups) as [keyof typeof groups, Player[]][]).map(([group, groupPlayers]) => groupPlayers.length > 0 && (
-            <section className="roster-group" key={group}><h3>{group.toUpperCase()} <span>{groupPlayers.length}</span></h3>{groupPlayers.map((player) => <button key={player.id} onClick={() => onOpenPlayer(player)}><span className="roster-slot">{player.position}</span><span><strong>{player.name}</strong><small>{player.teamCode} · {formatCurrency(player.contract.currentSalary)}</small></span><i>›</i></button>)}</section>
+            <section className="roster-group" key={group}><h3>{group.toUpperCase()} <span>{groupPlayers.length}</span></h3>{groupPlayers.map((player) => <button key={player.id} onClick={() => onOpenPlayer(player)}><span className="roster-slot">{player.position}</span><span><strong>{player.name}</strong><small>{player.teamCode} · {formatPlayerSalary(player)}</small></span><i>›</i></button>)}</section>
           ))
         ) : (
           <div className="depth-chart">

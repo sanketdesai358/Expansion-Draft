@@ -71,6 +71,16 @@ export const DEFAULT_PROTECTION_OVERRIDES: Readonly<
     "nba:1630241", // Sam Merrill
     "nba:1642878", // Tyrese Proctor
   ],
+  DAL: [
+    "nba:1642843", // Cooper Flagg
+    "nba:1629655", // Daniel Gafford
+    "nba:1641726", // Dereck Lively II
+    "spotrac:8051", // Kyrie Irving
+    "nba:1631108", // Max Christie
+    "nba:1630230", // Naji Marshall
+    "nba:1629023", // PJ Washington
+    "nba:1630583", // Santi Aldama
+  ],
 };
 
 export interface ProtectionValidation {
