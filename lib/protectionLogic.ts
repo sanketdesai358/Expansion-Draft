@@ -111,6 +111,56 @@ export const DEFAULT_PROTECTION_OVERRIDES: Readonly<
     "nba:203500", // Steven Adams
     "nba:1631106", // Tari Eason
   ],
+  MEM: [
+    "nba:1642907", // Cedric Coward
+    "nba:1642377", // Jaylen Wells
+    "nba:203924", // Jerami Grant
+    "nba:1642366", // Quinten Post
+    "nba:1641707", // Taylor Hendricks
+    "nba:1629660", // Ty Jerome
+    "nba:1642383", // Walter Clayton Jr.
+    "nba:1641744", // Zach Edey
+  ],
+  MIL: [
+    "spotrac:99260", // Bogoljub Marković
+    "nba:1627747", // Caris LeVert
+    "nba:1631170", // Jaime Jaquez Jr.
+    "nba:1642276", // Kel'el Ware
+    "nba:1626167", // Myles Turner
+    "nba:1631172", // Ousmane Dieng
+    "nba:1631157", // Ryan Rollins
+    "nba:1629639", // Tyler Herro
+  ],
+  MIN: [
+    "nba:1630162", // Anthony Edwards
+    "nba:1630245", // Ayo Dosunmu
+    "nba:1628978", // Donte DiVincenzo
+    "nba:1630183", // Jaden McDaniels
+    "nba:1641740", // Jaylen Clark
+    "nba:1630163", // LaMelo Ball
+    "nba:203497", // Rudy Gobert
+    "nba:1630545", // Terrence Shannon Jr.
+  ],
+  OKC: [
+    "nba:1642349", // Ajay Mitchell
+    "nba:1627936", // Alex Caruso
+    "nba:1641717", // Cason Wallace
+    "nba:1631096", // Chet Holmgren
+    "nba:1628392", // Isaiah Hartenstein
+    "nba:1631114", // Jalen Williams
+    "nba:1642272", // Jared McCain
+    "nba:1628983", // Shai Gilgeous-Alexander
+  ],
+  ORL: [
+    "nba:1641710", // Anthony Black
+    "nba:1630217", // Desmond Bane
+    "nba:1630532", // Franz Wagner
+    "nba:1630591", // Jalen Suggs
+    "nba:1642859", // Jase Richardson
+    "nba:1631094", // Paolo Banchero
+    "nba:1641783", // Tristan Da Silva
+    "nba:1628976", // Wendell Carter Jr.
+  ],
 };
 
 export interface ProtectionValidation {
