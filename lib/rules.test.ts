@@ -1,0 +1,150 @@
+import { describe, expect, it } from "vitest";
+import { HISTORICAL_EXPANSION_RULES } from "@/lib/expansionRules";
+import {
+  createDraftCoreState,
+  resetDraft,
+  selectPlayer,
+  undoLastPick,
+} from "@/lib/draftValidation";
+import {
+  defaultProtectedIdsForTeam,
+  toggleProtection,
+  validateTeamProtections,
+} from "@/lib/protectionLogic";
+import { calculateRosterSalary } from "@/lib/salaryCalculations";
+import type { Player } from "@/types";
+
+function player(overrides: Partial<Player> = {}): Player {
+  const id = overrides.id ?? "nba:1";
+  return {
+    id,
+    nbaPlayerId: Number(id.split(":")[1]) || null,
+    spotracId: id,
+    idSource: "nba",
+    name: `Player ${id}`,
+    teamCode: "ATL",
+    teamName: "Atlanta Hawks",
+    position: "G",
+    eligiblePositions: ["PG", "SG"],
+    age: 25,
+    height: null,
+    rosterStatus: "STANDARD",
+    depthRole: "ROTATION",
+    contract: {
+      currentSeason: "2026-27",
+      currentSalary: 10_000_000,
+      yearsRemaining: 2,
+      status: "guaranteed",
+      type: "Standard Contract",
+      freeAgencyYear: "2028-29",
+      schedule: [],
+    },
+    traditionalStats: {
+      season: "2025-26",
+      gp: 70,
+      gs: 20,
+      mpg: 24,
+      ppg: 10,
+      rpg: 4,
+      apg: 3,
+      spg: 1,
+      bpg: 0.4,
+      tov: 1.2,
+      fga: 8,
+      threePa: 3,
+      fta: 2,
+      fgPct: 0.48,
+      threePct: 0.36,
+      ftPct: 0.8,
+    },
+    advancedStats: null,
+    per36Stats: null,
+    per100Stats: null,
+    expansionEligible: true,
+    eligibilityNote: "Under contract.",
+    statsSourceTeam: "ATL",
+    dataQualityNotes: [],
+    ...overrides,
+  };
+}
+
+describe("protection rules", () => {
+  const roster = Array.from({ length: 10 }, (_, index) =>
+    player({ id: `nba:${index + 1}`, name: `Player ${index + 1}` }),
+  );
+
+  it("never auto-protects more than eight players", () => {
+    expect(defaultProtectedIdsForTeam(roster, HISTORICAL_EXPANSION_RULES)).toHaveLength(8);
+  });
+
+  it("rejects a ninth protected player", () => {
+    const protectedIds = roster.slice(0, 8).map(({ id }) => id);
+    const result = toggleProtection(
+      roster,
+      protectedIds,
+      roster[8].id,
+      HISTORICAL_EXPANSION_RULES,
+    );
+    expect(result.error).toMatch(/Maximum of 8/);
+    expect(result.protectedPlayerIds).toEqual(protectedIds);
+  });
+
+  it("requires at least one exposed player even on a short roster", () => {
+    const shortRoster = roster.slice(0, 4);
+    const validation = validateTeamProtections(
+      shortRoster,
+      shortRoster.map(({ id }) => id),
+      HISTORICAL_EXPANSION_RULES,
+    );
+    expect(validation.valid).toBe(false);
+    expect(validation.message).toMatch(/remain available/);
+  });
+});
+
+describe("draft selection rules", () => {
+  const first = player({ id: "nba:11", teamCode: "ATL" });
+  const teammate = player({ id: "nba:12", teamCode: "ATL" });
+  const other = player({ id: "nba:13", teamCode: "BOS", teamName: "Boston Celtics" });
+
+  it("cannot draft a protected player", () => {
+    const state = createDraftCoreState([first.id]);
+    expect(selectPlayer(state, first, HISTORICAL_EXPANSION_RULES).ok).toBe(false);
+  });
+
+  it("enforces one loss per existing team", () => {
+    const firstPick = selectPlayer(
+      createDraftCoreState(),
+      first,
+      HISTORICAL_EXPANSION_RULES,
+      "2026-08-11T00:00:00.000Z",
+    );
+    expect(firstPick.ok).toBe(true);
+    if (!firstPick.ok) return;
+    const secondPick = selectPlayer(firstPick.state, teammate, HISTORICAL_EXPANSION_RULES);
+    expect(secondPick.ok).toBe(false);
+  });
+
+  it("undo restores the former team's availability", () => {
+    const picked = selectPlayer(createDraftCoreState(), first, HISTORICAL_EXPANSION_RULES);
+    expect(picked.ok).toBe(true);
+    if (!picked.ok) return;
+    const undone = undoLastPick(picked.state, new Map([[first.id, first]]));
+    expect(undone.selectedPlayerIds).toEqual([]);
+    expect(undone.teamsWithPlayerLost).toEqual([]);
+  });
+
+  it("reset preserves protections and clears picks", () => {
+    const picked = selectPlayer(
+      createDraftCoreState([other.id]),
+      first,
+      HISTORICAL_EXPANSION_RULES,
+    );
+    expect(picked.ok).toBe(true);
+    if (!picked.ok) return;
+    expect(resetDraft(picked.state)).toEqual(createDraftCoreState([other.id]));
+  });
+
+  it("recalculates salary from selected players", () => {
+    expect(calculateRosterSalary([first, { ...other, contract: { ...other.contract, currentSalary: 7_500_000 } }])).toBe(17_500_000);
+  });
+});

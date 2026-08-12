@@ -1,0 +1,113 @@
+import { getPlayerEligibility } from "@/lib/playerEligibility";
+import type { ExpansionRules, Player } from "@/types";
+
+const roleOrder: Record<Player["depthRole"], number> = {
+  STARTER: 0,
+  ROTATION: 1,
+  RESERVE: 2,
+  DEVELOPMENTAL: 3,
+};
+
+export interface ProtectionValidation {
+  valid: boolean;
+  protectedCount: number;
+  exposedCount: number;
+  message: string | null;
+}
+
+export function compareForDefaultProtection(a: Player, b: Player) {
+  const roleDifference = roleOrder[a.depthRole] - roleOrder[b.depthRole];
+  if (roleDifference !== 0) return roleDifference;
+
+  const minutesDifference =
+    (b.traditionalStats?.mpg ?? -1) - (a.traditionalStats?.mpg ?? -1);
+  if (minutesDifference !== 0) return minutesDifference;
+
+  const yearsDifference = b.contract.yearsRemaining - a.contract.yearsRemaining;
+  if (yearsDifference !== 0) return yearsDifference;
+
+  const ageDifference = a.age - b.age;
+  if (ageDifference !== 0) return ageDifference;
+
+  return a.name.localeCompare(b.name);
+}
+
+export function defaultProtectedIdsForTeam(
+  teamPlayers: Player[],
+  rules: ExpansionRules,
+): string[] {
+  const eligible = teamPlayers
+    .filter((player) => getPlayerEligibility(player, rules).eligible)
+    .sort(compareForDefaultProtection);
+  const maximumAllowed = Math.min(
+    rules.protectedPlayersPerTeam,
+    Math.max(0, eligible.length - rules.minimumExposedPlayersPerTeam),
+  );
+  return eligible.slice(0, maximumAllowed).map((player) => player.id);
+}
+
+export function buildDefaultProtectionMap(
+  players: Player[],
+  rules: ExpansionRules,
+): Record<string, string[]> {
+  const byTeam = players.reduce<Record<string, Player[]>>((teams, player) => {
+    (teams[player.teamCode] ??= []).push(player);
+    return teams;
+  }, {});
+
+  return Object.fromEntries(
+    Object.entries(byTeam).map(([teamCode, teamPlayers]) => [
+      teamCode,
+      defaultProtectedIdsForTeam(teamPlayers, rules),
+    ]),
+  );
+}
+
+export function validateTeamProtections(
+  teamPlayers: Player[],
+  protectedPlayerIds: Iterable<string>,
+  rules: ExpansionRules,
+): ProtectionValidation {
+  const eligibleIds = new Set(
+    teamPlayers
+      .filter((player) => getPlayerEligibility(player, rules).eligible)
+      .map((player) => player.id),
+  );
+  const protectedIds = new Set(protectedPlayerIds);
+  const protectedCount = [...protectedIds].filter((id) => eligibleIds.has(id)).length;
+  const exposedCount = eligibleIds.size - protectedCount;
+
+  if (protectedCount > rules.protectedPlayersPerTeam) {
+    return {
+      valid: false,
+      protectedCount,
+      exposedCount,
+      message: `Maximum of ${rules.protectedPlayersPerTeam} protected players reached.`,
+    };
+  }
+  if (exposedCount < rules.minimumExposedPlayersPerTeam) {
+    return {
+      valid: false,
+      protectedCount,
+      exposedCount,
+      message: `At least ${rules.minimumExposedPlayersPerTeam} eligible player must remain available.`,
+    };
+  }
+  return { valid: true, protectedCount, exposedCount, message: null };
+}
+
+export function toggleProtection(
+  teamPlayers: Player[],
+  protectedPlayerIds: string[],
+  playerId: string,
+  rules: ExpansionRules,
+): { protectedPlayerIds: string[]; error: string | null } {
+  const next = new Set(protectedPlayerIds);
+  if (next.has(playerId)) next.delete(playerId);
+  else next.add(playerId);
+
+  const validation = validateTeamProtections(teamPlayers, next, rules);
+  return validation.valid
+    ? { protectedPlayerIds: [...next], error: null }
+    : { protectedPlayerIds, error: validation.message };
+}
