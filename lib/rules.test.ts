@@ -112,7 +112,6 @@ describe("protection rules", () => {
         "Sam Hauser",
       ],
       BKN: [
-        "Ben Saraf",
         "Danny Wolf",
         "Day'Ron Sharpe",
         "Egor Demin",
@@ -120,6 +119,7 @@ describe("protection rules", () => {
         "Keon Ellis",
         "Michael Porter Jr.",
         "Nolan Traore",
+        "Terance Mann",
       ],
       CHA: [
         "Brandon Miller",
@@ -192,10 +192,10 @@ describe("protection rules", () => {
         "Tari Eason",
       ],
       MEM: [
+        "Cam Spencer",
         "Cedric Coward",
+        "Isaiah Stewart",
         "Jaylen Wells",
-        "Jerami Grant",
-        "Quinten Post",
         "Taylor Hendricks",
         "Ty Jerome",
         "Walter Clayton Jr.",

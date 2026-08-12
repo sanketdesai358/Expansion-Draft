@@ -32,7 +32,6 @@ export const DEFAULT_PROTECTION_OVERRIDES: Readonly<
     "nba:1630573", // Sam Hauser
   ],
   BKN: [
-    "nba:1642879", // Ben Saraf
     "nba:1642874", // Danny Wolf
     "nba:1630549", // Day'Ron Sharpe
     "nba:1642856", // Egor Demin
@@ -40,6 +39,7 @@ export const DEFAULT_PROTECTION_OVERRIDES: Readonly<
     "nba:1631165", // Keon Ellis
     "nba:1629008", // Michael Porter Jr.
     "nba:1642849", // Nolan Traore
+    "nba:1629611", // Terance Mann
   ],
   CHA: [
     "nba:1641706", // Brandon Miller
@@ -112,10 +112,10 @@ export const DEFAULT_PROTECTION_OVERRIDES: Readonly<
     "nba:1631106", // Tari Eason
   ],
   MEM: [
+    "nba:1642285", // Cam Spencer
     "nba:1642907", // Cedric Coward
+    "nba:1630191", // Isaiah Stewart
     "nba:1642377", // Jaylen Wells
-    "nba:203924", // Jerami Grant
-    "nba:1642366", // Quinten Post
     "nba:1641707", // Taylor Hendricks
     "nba:1629660", // Ty Jerome
     "nba:1642383", // Walter Clayton Jr.
