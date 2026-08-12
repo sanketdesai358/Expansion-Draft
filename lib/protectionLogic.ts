@@ -81,6 +81,36 @@ export const DEFAULT_PROTECTION_OVERRIDES: Readonly<
     "nba:1629023", // PJ Washington
     "nba:1630583", // Santi Aldama
   ],
+  DET: [
+    "nba:1641709", // Ausar Thompson
+    "nba:1630595", // Cade Cunningham
+    "nba:1642450", // Daniss Jenkins
+    "nba:1629130", // Duncan Robinson
+    "nba:1630198", // Isaiah Joe
+    "nba:1631105", // Jalen Duren
+    "nba:1628381", // John Collins
+    "nba:1630194", // Paul Reed
+  ],
+  GSW: [
+    "nba:1641764", // Brandin Podziemski
+    "nba:203110", // Draymond Green
+    "nba:1630611", // Gui Santos
+    "nba:202710", // Jimmy Butler
+    "nba:204001", // Kristaps Porzingis
+    "nba:1630541", // Moses Moody
+    "nba:201939", // Stephen Curry
+    "nba:1642954", // Will Richard
+  ],
+  HOU: [
+    "nba:1630578", // Alperen Sengun
+    "nba:1641708", // Amen Thompson
+    "spotrac:20778", // Fred VanVleet
+    "nba:1631095", // Jabari Smith Jr.
+    "nba:201142", // Kevin Durant
+    "nba:1642263", // Reed Sheppard
+    "nba:203500", // Steven Adams
+    "nba:1631106", // Tari Eason
+  ],
 };
 
 export interface ProtectionValidation {

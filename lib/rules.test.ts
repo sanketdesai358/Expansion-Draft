@@ -161,6 +161,36 @@ describe("protection rules", () => {
         "PJ Washington",
         "Santi Aldama",
       ],
+      DET: [
+        "Ausar Thompson",
+        "Cade Cunningham",
+        "Daniss Jenkins",
+        "Duncan Robinson",
+        "Isaiah Joe",
+        "Jalen Duren",
+        "John Collins",
+        "Paul Reed",
+      ],
+      GSW: [
+        "Brandin Podziemski",
+        "Draymond Green",
+        "Gui Santos",
+        "Jimmy Butler",
+        "Kristaps Porzingis",
+        "Moses Moody",
+        "Stephen Curry",
+        "Will Richard",
+      ],
+      HOU: [
+        "Alperen Sengun",
+        "Amen Thompson",
+        "Fred VanVleet",
+        "Jabari Smith Jr.",
+        "Kevin Durant",
+        "Reed Sheppard",
+        "Steven Adams",
+        "Tari Eason",
+      ],
     };
 
     for (const [teamCode, names] of Object.entries(expectedNames)) {
