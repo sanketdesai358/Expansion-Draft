@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { DraftRoom } from "@/components/DraftRoom";
 import { FinalRoster } from "@/components/FinalRoster";
 import { ProtectionBoard } from "@/components/ProtectionBoard";
-import { HISTORICAL_EXPANSION_RULES, RULE_UNCERTAINTIES } from "@/lib/expansionRules";
+import { HISTORICAL_EXPANSION_RULES } from "@/lib/expansionRules";
 import { createDraftCoreState, type DraftCoreState } from "@/lib/draftValidation";
 import { DRAFT_STORAGE_KEY, parseDraft, serializeDraft } from "@/lib/persistence";
 import { buildDefaultProtectionMap } from "@/lib/protectionLogic";
@@ -91,7 +91,7 @@ function sanitizeRestoredDraft(draft: DraftState, playersById: Map<string, Playe
 }
 
 export function ExpansionApp({ players, teams }: ExpansionAppProps) {
-  const [phase, setPhase] = useState<Phase>("landing");
+  const [phase, setPhase] = useState<Phase>("setup");
   const [expansionTeam, setExpansionTeam] = useState<ExpansionTeam>(DEFAULT_EXPANSION_TEAM);
   const [protectedByTeam, setProtectedByTeam] = useState<Record<string, string[]>>(() =>
     emptyProtectionMap(teams),
@@ -212,7 +212,7 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
     setProtectedByTeam(emptyProtectionMap(teams));
     setCore(createDraftCoreState());
     setSavedDraft(null);
-    setPhase("landing");
+    setPhase("setup");
   };
 
   const keepProtectionsAndRedraft = () => {
@@ -288,20 +288,15 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
             <article className="scenario-card scenario-featured">
               <div className="scenario-label">QUICK START · RECOMMENDED</div>
               <h2>Generate protected lists</h2>
-              <p>We&apos;ve created a default protection scenario so you can start drafting immediately. Twenty-one manually set teams use curated lists; the other teams use declared roster role, minutes, age, and contract years.</p>
-              <ul><li>Eight protected players per team</li><li>At least one eligible player exposed</li><li>Restricted free agents included</li><li>Incoming 2026 rookies excluded</li><li>Every protection can be changed</li></ul>
               <button className="button button-primary button-wide" onClick={() => enterDraft(defaultProtections)}>START WITH DEFAULT PROTECTIONS →</button>
               <button className="text-button" onClick={() => { setProtectedByTeam(defaultProtections); setPhase("protections"); }}>REVIEW &amp; EDIT FIRST</button>
             </article>
             <article className="scenario-card">
               <div className="scenario-label">POWER USER</div>
               <h2>Choose every team&apos;s protections</h2>
-              <p>Start with a blank league board and determine which players every existing franchise makes available.</p>
-              <ul><li>All 30 teams in one board</li><li>Automatic rule enforcement</li><li>Auto-set individual teams anytime</li></ul>
               <button className="button button-outline button-wide" onClick={() => { setProtectedByTeam(emptyProtectionMap(teams)); setPhase("protections"); }}>OPEN PROTECTION BOARD →</button>
             </article>
           </div>
-          <aside className="rules-note"><span>HISTORICAL MODE · PRE-DRAFT</span><p>{HISTORICAL_EXPANSION_RULES.disclaimer} This scenario occurs before the 2026 NBA Draft, so its incoming class is not part of the player pool. Restricted free agents are included; under the historical rule, a selected RFA becomes unrestricted.</p><details><summary>What is not confirmed?</summary><ul>{RULE_UNCERTAINTIES.map((item) => <li key={item}>{item}</li>)}</ul></details></aside>
         </section>
       </main>
     );

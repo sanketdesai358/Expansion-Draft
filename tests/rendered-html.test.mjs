@@ -15,15 +15,17 @@ async function render() {
   );
 }
 
-test("server-renders the expansion draft landing page", async () => {
+test("server-renders the scenario selection page first", async () => {
   const response = await render();
   assert.equal(response.status, 200);
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
   assert.match(html, /<title>Build the NBA&#x27;s Next Team/);
-  assert.match(html, /BUILD THE NBA/);
-  assert.match(html, /START DRAFT/);
-  assert.match(html, /DATA, NOT OPINIONS/);
+  assert.match(html, /How do you want to build the pool/);
+  assert.match(html, /START WITH DEFAULT PROTECTIONS/);
+  assert.match(html, /OPEN PROTECTION BOARD/);
+  assert.doesNotMatch(html, /Twenty-one manually set teams/);
+  assert.doesNotMatch(html, /HISTORICAL MODE/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/i);
 });

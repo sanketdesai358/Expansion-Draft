@@ -615,7 +615,7 @@ button:disabled {
 
 .scenario-card {
   position: relative;
-  min-height: 445px;
+  min-height: 280px;
   border: 1px solid var(--line);
   padding: 35px;
   background: var(--paper-2);
@@ -2510,7 +2510,7 @@ button:disabled {
   }
 
   .scenario-card {
-    min-height: 450px;
+    min-height: 280px;
     padding: 26px;
   }
 
