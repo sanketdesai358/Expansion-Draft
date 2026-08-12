@@ -161,6 +161,66 @@ export const DEFAULT_PROTECTION_OVERRIDES: Readonly<
     "nba:1641783", // Tristan Da Silva
     "nba:1628976", // Wendell Carter Jr.
   ],
+  PHX: [
+    "nba:1631221", // Collin Gillespie
+    "nba:1626164", // Devin Booker
+    "nba:1628415", // Dillon Brooks
+    "nba:1630224", // Jalen Green
+    "nba:1642863", // Khaman Maluach
+    "nba:1628379", // Luke Kennard
+    "nba:1631109", // Mark Williams
+    "nba:1628970", // Miles Bridges
+  ],
+  POR: [
+    "spotrac:10814", // Damian Lillard
+    "nba:1630166", // Deni Avdija
+    "nba:1642270", // Donovan Clingan
+    "nba:201950", // Jrue Holiday
+    "nba:1629057", // Robert Williams III
+    "nba:1630703", // Scoot Henderson
+    "nba:1631101", // Shaedon Sharpe
+    "nba:1641739", // Toumani Camara
+  ],
+  SAC: [
+    "nba:1631342", // Daeqwon Plowden
+    "nba:1629631", // De'Andre Hunter
+    "nba:1627734", // Domantas Sabonis
+    "nba:1631099", // Keegan Murray
+    "nba:1628370", // Malik Monk
+    "nba:1642875", // Maxime Raynaud
+    "nba:1642363", // Nique Clifford
+    "nba:1630173", // Precious Achiuwa
+  ],
+  SAS: [
+    "nba:1642868", // Carter Bryant
+    "nba:1628368", // De'Aaron Fox
+    "nba:1630170", // Devin Vassell
+    "nba:1642844", // Dylan Harper
+    "nba:1629640", // Keldon Johnson
+    "nba:1642264", // Stephon Castle
+    "nba:202699", // Tobias Harris
+    "nba:1641705", // Victor Wembanyama
+  ],
+  UTA: [
+    "nba:1642846", // Ace Bailey
+    "nba:1628991", // Jaren Jackson Jr.
+    "nba:1629723", // John Konchar
+    "nba:1629006", // Josh Okogie
+    "nba:203994", // Jusuf Nurkic
+    "nba:1641718", // Keyonte George
+    "nba:1642271", // Kyle Filipowski
+    "nba:1628374", // Lauri Markkanen
+  ],
+  WAS: [
+    "nba:1642259", // Alex Sarr
+    "nba:203076", // Anthony Davis
+    "nba:1641731", // Bilal Coulibaly
+    "nba:1642267", // Bub Carrington
+    "nba:203114", // Khris Middleton
+    "nba:1629027", // Trae Young
+    "nba:1642848", // Tre Johnson
+    "nba:1642860", // Will Riley
+  ],
 };
 
 export interface ProtectionValidation {
