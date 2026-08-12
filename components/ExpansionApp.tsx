@@ -11,17 +11,17 @@ import { buildDefaultProtectionMap } from "@/lib/protectionLogic";
 import { calculateRosterSalary } from "@/lib/salaryCalculations";
 import type { DraftState, ExistingTeam, ExpansionTeam, Player } from "@/types";
 
-type Phase = "landing" | "franchise" | "setup" | "protections" | "draft" | "final";
+type Phase = "landing" | "setup" | "protections" | "draft" | "final";
 
 interface ExpansionAppProps {
   players: Player[];
   teams: ExistingTeam[];
 }
 
-const presetTeams: ExpansionTeam[] = [
-  { city: "Seattle", abbreviation: "SEA" },
-  { city: "Las Vegas", abbreviation: "LVG" },
-];
+const DEFAULT_EXPANSION_TEAM: ExpansionTeam = {
+  city: "Seattle",
+  abbreviation: "SEA",
+};
 
 function emptyProtectionMap(teams: ExistingTeam[]) {
   return Object.fromEntries(teams.map((team) => [team.code, [] as string[]]));
@@ -92,15 +92,12 @@ function sanitizeRestoredDraft(draft: DraftState, playersById: Map<string, Playe
 
 export function ExpansionApp({ players, teams }: ExpansionAppProps) {
   const [phase, setPhase] = useState<Phase>("landing");
-  const [expansionTeam, setExpansionTeam] = useState<ExpansionTeam | null>(null);
+  const [expansionTeam, setExpansionTeam] = useState<ExpansionTeam>(DEFAULT_EXPANSION_TEAM);
   const [protectedByTeam, setProtectedByTeam] = useState<Record<string, string[]>>(() =>
     emptyProtectionMap(teams),
   );
   const [core, setCore] = useState<DraftCoreState>(() => createDraftCoreState());
   const [savedDraft, setSavedDraft] = useState<DraftState | null>(null);
-  const [showCustom, setShowCustom] = useState(false);
-  const [customCity, setCustomCity] = useState("");
-  const [customAbbreviation, setCustomAbbreviation] = useState("");
   const [saveNotice, setSaveNotice] = useState<string | null>(null);
 
   const playerMap = useMemo(
@@ -127,8 +124,7 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
     [selectedPlayers],
   );
 
-  const currentDraftState = useMemo<DraftState | null>(() => {
-    if (!expansionTeam) return null;
+  const currentDraftState = useMemo<DraftState>(() => {
     return {
       expansionTeam,
       expansionRules: HISTORICAL_EXPANSION_RULES,
@@ -178,19 +174,11 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
     [playerMap, teams],
   );
 
-  const chooseTeam = (team: ExpansionTeam) => {
-    setExpansionTeam(team);
+  const beginNewDraft = () => {
+    setExpansionTeam(DEFAULT_EXPANSION_TEAM);
+    setProtectedByTeam(emptyProtectionMap(teams));
+    setCore(createDraftCoreState());
     setPhase("setup");
-  };
-
-  const submitCustomTeam = (event: React.FormEvent) => {
-    event.preventDefault();
-    const abbreviation = customAbbreviation.trim().toUpperCase().slice(0, 3);
-    if (!customCity.trim() || abbreviation.length !== 3) return;
-    chooseTeam({
-      city: customCity.trim(),
-      abbreviation,
-    });
   };
 
   const enterDraft = (map: Record<string, string[]>) => {
@@ -201,14 +189,12 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
   };
 
   const saveDraftNow = useCallback(() => {
-    if (!currentDraftState) return;
     localStorage.setItem(DRAFT_STORAGE_KEY, serializeDraft(currentDraftState));
     setSaveNotice("Draft saved on this device.");
     window.setTimeout(() => setSaveNotice(null), 2200);
   }, [currentDraftState]);
 
   const shareDraft = useCallback(async () => {
-    if (!currentDraftState) return;
     const shareUrl = `${window.location.origin}${window.location.pathname}#draft=${encodeHashDraft(currentDraftState)}`;
     try {
       await navigator.clipboard.writeText(shareUrl);
@@ -222,7 +208,7 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
   const startOver = () => {
     localStorage.removeItem(DRAFT_STORAGE_KEY);
     window.history.replaceState(null, "", window.location.pathname);
-    setExpansionTeam(null);
+    setExpansionTeam(DEFAULT_EXPANSION_TEAM);
     setProtectedByTeam(emptyProtectionMap(teams));
     setCore(createDraftCoreState());
     setSavedDraft(null);
@@ -254,7 +240,7 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
               Create an expansion franchise and draft your roster from the NBA&apos;s available players.
             </p>
             <div className="hero-actions">
-              <button className="button button-primary button-large" onClick={() => setPhase("franchise")}>START DRAFT <span>→</span></button>
+              <button className="button button-primary button-large" onClick={beginNewDraft}>START DRAFT <span>→</span></button>
               <span className="hero-facts">30 TEAMS · {eligiblePlayerCount} PRE-DRAFT ELIGIBLE · YOU&apos;RE THE GM</span>
             </div>
             {savedDraft && (
@@ -278,11 +264,10 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
           </div>
         </section>
 
-        <section className="three-steps" aria-label="How it works">
+        <section className="draft-steps" aria-label="How it works">
           {[
-            ["01", "CHOOSE YOUR MARKET", "Seattle, Las Vegas, or enter your own city."],
-            ["02", "SEE WHO'S AVAILABLE", "Explore the players left unprotected around the NBA."],
-            ["03", "DRAFT YOUR TEAM", "Use statistics and contracts. Make every decision yourself."],
+            ["01", "SET PROTECTIONS", "Use the default scenario or control every protected list."],
+            ["02", "DRAFT YOUR TEAM", "Explore the available pool and make every decision yourself."],
           ].map(([number, title, description]) => (
             <article key={number}>
               <span>{number}</span><div><h2>{title}</h2><p>{description}</p></div>
@@ -293,46 +278,10 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
     );
   }
 
-  if (phase === "franchise") {
+  if (phase === "setup") {
     return (
       <main className="setup-shell">
-        <SetupHeader step="01 / 03" title="CHOOSE YOUR MARKET" onBack={() => setPhase("landing")} />
-        <section className="setup-content franchise-content">
-          <div className="section-heading"><p className="eyebrow"><span /> EXPANSION MARKET</p><h1>Where are you setting up shop?</h1><p>Choose a launch city. The badge is fictional and uses only your abbreviation.</p></div>
-          <div className="franchise-grid">
-            {presetTeams.map((team, index) => (
-              <button className="franchise-tile" key={team.abbreviation} onClick={() => chooseTeam(team)}>
-                <span className={`identity-badge identity-${index}`}>{team.abbreviation}</span>
-                <span className="tile-kicker">PRESET MARKET</span>
-                <strong>{team.city}</strong>
-                <span className="tile-action">SELECT CITY →</span>
-              </button>
-            ))}
-            <button className="franchise-tile franchise-custom" onClick={() => setShowCustom((value) => !value)}>
-              <span className="identity-badge identity-custom">+</span>
-              <span className="tile-kicker">CUSTOM MARKET</span>
-              <strong>Create my own</strong>
-              <small>City and 3-letter abbreviation</small>
-              <span className="tile-action">SET MARKET →</span>
-            </button>
-          </div>
-          {showCustom && (
-            <form className="custom-team-form" onSubmit={submitCustomTeam}>
-              <label>CITY<input value={customCity} onChange={(event) => setCustomCity(event.target.value)} placeholder="Vancouver" required /></label>
-              <label>3-LETTER ABBREVIATION<input value={customAbbreviation} onChange={(event) => setCustomAbbreviation(event.target.value.toUpperCase().replace(/[^A-Z]/g, "").slice(0, 3))} placeholder="VAN" minLength={3} maxLength={3} required /></label>
-              <div className="custom-preview"><span>{customAbbreviation || "---"}</span><small>MARKET PREVIEW</small></div>
-              <button className="button button-primary" type="submit">USE THIS MARKET →</button>
-            </form>
-          )}
-        </section>
-      </main>
-    );
-  }
-
-  if (phase === "setup" && expansionTeam) {
-    return (
-      <main className="setup-shell">
-        <SetupHeader step="02 / 03" title="CHOOSE YOUR SCENARIO" onBack={() => setPhase("franchise")} team={expansionTeam} />
+        <SetupHeader step="01 / 02" title="CHOOSE YOUR SCENARIO" onBack={() => setPhase("landing")} team={expansionTeam} />
         <section className="setup-content scenario-content">
           <div className="section-heading"><p className="eyebrow"><span /> PLAYER PROTECTION</p><h1>How do you want to build the pool?</h1><p>Use a transparent default scenario or control every team&apos;s protected list yourself.</p></div>
           <div className="scenario-grid">
@@ -358,7 +307,7 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
     );
   }
 
-  if (phase === "protections" && expansionTeam) {
+  if (phase === "protections") {
     return (
       <ProtectionBoard
         players={players}
@@ -373,7 +322,7 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
     );
   }
 
-  if (phase === "draft" && expansionTeam) {
+  if (phase === "draft") {
     return (
       <DraftRoom
         players={players}
@@ -391,7 +340,7 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
     );
   }
 
-  if (phase === "final" && expansionTeam) {
+  if (phase === "final") {
     return (
       <FinalRoster
         team={expansionTeam}

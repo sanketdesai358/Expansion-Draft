@@ -1,6 +1,6 @@
 # NBA Expansion Draft Room
 
-An interactive, factual NBA expansion-draft simulator. Users choose an expansion market, control protection lists, explore current contracts and 2025-26 statistics, and make every roster decision themselves. The default scenario occurs before the 2026 NBA Draft, so the incoming rookie class is excluded.
+An interactive, factual NBA expansion-draft simulator. Users control protection lists, explore current contracts and 2025-26 statistics, and make every roster decision themselves. The default scenario occurs before the 2026 NBA Draft, so the incoming rookie class is excluded.
 
 ## Local development
 

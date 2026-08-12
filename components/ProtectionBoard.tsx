@@ -102,7 +102,7 @@ export function ProtectionBoard({
     <main className="protection-shell">
       <header className="draft-header protection-header">
         <div className="draft-brand"><span>{expansionTeam.abbreviation}</span><div><small>EXPANSION FILE</small><strong>{expansionTeam.city.toUpperCase()}</strong></div></div>
-        <div className="draft-title"><span>03 / 03 · SETUP</span><h1>PROTECTION BOARD</h1></div>
+        <div className="draft-title"><span>02 / 02 · SETUP</span><h1>PROTECTION BOARD</h1></div>
         <div className="header-actions"><button className="button button-dark" onClick={onBack}>← SETUP</button><button className="button button-primary" disabled={invalidTeams.length > 0} onClick={onBegin}>ENTER DRAFT ROOM →</button></div>
       </header>
 
