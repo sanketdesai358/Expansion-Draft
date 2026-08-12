@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { players as currentPlayers } from "@/data";
 import { HISTORICAL_EXPANSION_RULES } from "@/lib/expansionRules";
 import {
   createDraftCoreState,
@@ -7,6 +8,7 @@ import {
   undoLastPick,
 } from "@/lib/draftValidation";
 import {
+  buildDefaultProtectionMap,
   defaultProtectedIdsForTeam,
   toggleProtection,
   validateTeamProtections,
@@ -77,6 +79,53 @@ describe("protection rules", () => {
 
   it("never auto-protects more than eight players", () => {
     expect(defaultProtectedIdsForTeam(roster, HISTORICAL_EXPANSION_RULES)).toHaveLength(8);
+  });
+
+  it("uses the curated defaults for Atlanta, Boston, and Brooklyn", () => {
+    const protections = buildDefaultProtectionMap(
+      currentPlayers,
+      HISTORICAL_EXPANSION_RULES,
+    );
+    const playersById = new Map(currentPlayers.map((currentPlayer) => [
+      currentPlayer.id,
+      currentPlayer,
+    ]));
+    const expectedNames = {
+      ATL: [
+        "Aaron Wiggins",
+        "Asa Newell",
+        "C.J. McCollum",
+        "Dyson Daniels",
+        "Jalen Johnson",
+        "Luguentz Dort",
+        "Nickeil Alexander-Walker",
+        "Onyeka Okongwu",
+      ],
+      BOS: [
+        "Baylor Scheierman",
+        "Derrick White",
+        "Hugo Gonzalez",
+        "Jayson Tatum",
+        "Mitchell Robinson",
+        "Neemias Queta",
+        "Payton Pritchard",
+        "Sam Hauser",
+      ],
+      BKN: [
+        "Ben Saraf",
+        "Danny Wolf",
+        "Day'Ron Sharpe",
+        "Egor Demin",
+        "Julius Randle",
+        "Keon Ellis",
+        "Michael Porter Jr.",
+        "Nolan Traore",
+      ],
+    };
+
+    for (const [teamCode, names] of Object.entries(expectedNames)) {
+      expect(protections[teamCode].map((id) => playersById.get(id)?.name)).toEqual(names);
+    }
   });
 
   it("rejects a ninth protected player", () => {

@@ -288,7 +288,7 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
             <article className="scenario-card scenario-featured">
               <div className="scenario-label">QUICK START · RECOMMENDED</div>
               <h2>Generate protected lists</h2>
-              <p>We&apos;ve created a default protection scenario so you can start drafting immediately. It uses declared roster role, minutes, age, and contract years—no grades or player values.</p>
+              <p>We&apos;ve created a default protection scenario so you can start drafting immediately. Atlanta, Boston, and Brooklyn use curated lists; the other teams use declared roster role, minutes, age, and contract years.</p>
               <ul><li>Eight protected players per team</li><li>At least one eligible player exposed</li><li>Incoming 2026 rookies excluded</li><li>Every protection can be changed</li></ul>
               <button className="button button-primary button-wide" onClick={() => enterDraft(defaultProtections)}>START WITH DEFAULT PROTECTIONS →</button>
               <button className="text-button" onClick={() => { setProtectedByTeam(defaultProtections); setPhase("protections"); }}>REVIEW &amp; EDIT FIRST</button>

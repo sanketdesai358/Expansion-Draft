@@ -2,6 +2,8 @@
 
 An interactive, factual NBA expansion-draft simulator. Users control protection lists, explore current contracts and 2025-26 statistics, and make every roster decision themselves. The default scenario occurs before the 2026 NBA Draft, so the incoming rookie class is excluded.
 
+The default protection scenario uses curated lists for Atlanta, Boston, and Brooklyn. The remaining teams use the transparent roster-role, minutes, contract-years, and age heuristic.
+
 ## Local development
 
 ```bash

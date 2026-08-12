@@ -8,6 +8,41 @@ const roleOrder: Record<Player["depthRole"], number> = {
   DEVELOPMENTAL: 3,
 };
 
+export const DEFAULT_PROTECTION_OVERRIDES: Readonly<
+  Record<string, readonly string[]>
+> = {
+  ATL: [
+    "nba:1630598", // Aaron Wiggins
+    "nba:1642854", // Asa Newell
+    "nba:203468", // C.J. McCollum
+    "nba:1630700", // Dyson Daniels
+    "nba:1630552", // Jalen Johnson
+    "nba:1629652", // Luguentz Dort
+    "nba:1629638", // Nickeil Alexander-Walker
+    "nba:1630168", // Onyeka Okongwu
+  ],
+  BOS: [
+    "nba:1631248", // Baylor Scheierman
+    "nba:1628401", // Derrick White
+    "nba:1642864", // Hugo Gonzalez
+    "nba:1628369", // Jayson Tatum
+    "nba:1629011", // Mitchell Robinson
+    "nba:1629674", // Neemias Queta
+    "nba:1630202", // Payton Pritchard
+    "nba:1630573", // Sam Hauser
+  ],
+  BKN: [
+    "nba:1642879", // Ben Saraf
+    "nba:1642874", // Danny Wolf
+    "nba:1630549", // Day'Ron Sharpe
+    "nba:1642856", // Egor Demin
+    "nba:203944", // Julius Randle
+    "nba:1631165", // Keon Ellis
+    "nba:1629008", // Michael Porter Jr.
+    "nba:1642849", // Nolan Traore
+  ],
+};
+
 export interface ProtectionValidation {
   valid: boolean;
   protectedCount: number;
@@ -43,6 +78,20 @@ export function defaultProtectedIdsForTeam(
     rules.protectedPlayersPerTeam,
     Math.max(0, eligible.length - rules.minimumExposedPlayersPerTeam),
   );
+
+  const teamCode = eligible[0]?.teamCode ?? teamPlayers[0]?.teamCode;
+  const override = teamCode ? DEFAULT_PROTECTION_OVERRIDES[teamCode] : undefined;
+  if (override) {
+    const eligibleIds = new Set(eligible.map((player) => player.id));
+    const resolvedOverride = override.filter((playerId) => eligibleIds.has(playerId));
+    if (
+      resolvedOverride.length === override.length &&
+      resolvedOverride.length <= maximumAllowed
+    ) {
+      return [...resolvedOverride];
+    }
+  }
+
   return eligible.slice(0, maximumAllowed).map((player) => player.id);
 }
 

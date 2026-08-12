@@ -84,7 +84,7 @@ export function ProtectionBoard({
       ...protectedByTeam,
       [teamCode]: defaultProtectedIdsForTeam(playersByTeam[teamCode] ?? [], rules),
     });
-    setNotice(`${teamCode} reset to the transparent default scenario.`);
+    setNotice(`${teamCode} reset to the default protection scenario.`);
   };
 
   const autoSetAll = () => {
@@ -95,7 +95,7 @@ export function ProtectionBoard({
       ]),
     );
     onChange(next);
-    setNotice("All 30 teams were set to the transparent default scenario.");
+    setNotice("All 30 teams were set to the default protection scenario.");
   };
 
   return (
