@@ -14,6 +14,7 @@ The default scenario translates the NBA's official 2004 Charlotte Bobcats expans
 | Restricted free agents | RFAs could be exposed; a selected RFA became unrestricted. | RFA eligibility and outcome are centralized configuration fields. |
 | Salary cap | Charlotte could draft without regard to the cap; its first two operating caps were 66% and 75% of the league cap. | The draft room reports the historical cap reference but does not reject picks on payroll. |
 | Two-way contracts | Two-way contracts did not exist in 2004. | Historical mode excludes them and labels this future treatment unconfirmed. |
+| NBA Draft timing | This scenario is intentionally staged before the 2026 NBA Draft. | All players in the official incoming 2026 draft class are excluded; players who already appeared in 2025-26 remain in the incumbent-player universe. |
 
 ## Sources reviewed
 
@@ -23,6 +24,7 @@ The default scenario translates the NBA's official 2004 Charlotte Bobcats expans
 - [Spotrac: NBA Expansion Series — Expansion Draft Rules](https://www.spotrac.com/news/_/id/2086/nba-expansion-series-expansion-draft-rules)
 - [NBA CBA 101 (2024-25)](https://cms.nba.com/wp-content/uploads/sites/4/2024/11/2024-25-CBA-101.pdf)
 - [NBA G League: current standard-roster and two-way roster limits](https://gleague.nba.com/about)
+- [NBA: official 2026 Draft results, picks 1-60](https://www.nba.com/news/2026-nba-draft-order)
 
 ## Unconfirmed for a future expansion
 

@@ -1,6 +1,7 @@
 export type RuleStatus = "historical" | "confirmed" | "custom";
 export type TwoWayPlayerTreatment = "excluded" | "included" | "unconfirmed";
 export type DraftSalaryCapTreatment = "informational" | "hard-limit" | "none";
+export type NbaDraftTiming = "before-nba-draft" | "after-nba-draft" | "unconfirmed";
 
 export interface ExpansionRules {
   id: string;
@@ -15,6 +16,7 @@ export interface ExpansionRules {
   allowUnrestrictedFreeAgents: boolean;
   restrictedFreeAgentSelectionOutcome: "becomes-unrestricted" | "rights-transfer" | "unconfirmed";
   twoWayPlayerTreatment: TwoWayPlayerTreatment;
+  nbaDraftTiming: NbaDraftTiming;
   yearOneExpansionCapPct: number | null;
   yearTwoExpansionCapPct: number | null;
   draftSalaryCapTreatment: DraftSalaryCapTreatment;
@@ -121,6 +123,7 @@ export interface Player {
   advancedStats: AdvancedStats | null;
   per36Stats: RateStats | null;
   per100Stats: RateStats | null;
+  incomingRookie: boolean;
   expansionEligible: boolean;
   eligibilityNote: string;
   statsSourceTeam: string | null;
@@ -138,7 +141,6 @@ export interface ExistingTeam {
 
 export interface ExpansionTeam {
   city: string;
-  name: string;
   abbreviation: string;
 }
 

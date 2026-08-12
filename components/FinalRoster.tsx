@@ -64,14 +64,14 @@ export function FinalRoster({
     <main className="final-shell">
       <header className="final-header">
         <button className="back-button" onClick={onBack}>← DRAFT ROOM</button>
-        <div className="final-wordmark"><span>{team.abbreviation}</span><div><small>EXPANSION DRAFT · FINAL ROSTER</small><strong>{team.city.toUpperCase()} {team.name.toUpperCase()}</strong></div></div>
+        <div className="final-wordmark"><span>{team.abbreviation}</span><div><small>EXPANSION DRAFT · FINAL ROSTER</small><strong>{team.city.toUpperCase()}</strong></div></div>
         <button className="button button-primary" onClick={onShare}>COPY SHARE LINK</button>
       </header>
       {saveNotice && <div className="notice-bar">{saveNotice}</div>}
 
       <section className="final-hero">
         <p className="eyebrow"><span /> YOUR EXPANSION ROSTER</p>
-        <h1>{team.city.toUpperCase()}<br /><em>{team.name.toUpperCase()}</em></h1>
+        <h1><em>{team.city.toUpperCase()}</em></h1>
         <p>{selectedPlayers.length} players selected under the historical expansion-rule scenario.</p>
       </section>
 
@@ -98,7 +98,7 @@ export function FinalRoster({
       </section>
 
       <section className="run-it-back"><p className="eyebrow"><span /> NEW SCENARIO</p><h2>RUN IT BACK</h2><p>Draft a different roster from the same player pool, or start from a new franchise and protection scenario.</p><div><button className="button button-primary button-large" onClick={onRedraft}>KEEP PROTECTIONS, REDRAFT →</button><button className="button button-light button-large" onClick={onStartOver}>NEW EXPANSION DRAFT</button></div></section>
-      <footer className="final-disclaimer">Statistics: 2025–26 NBA Regular Season · Contracts: 2026–27 · No grades, rankings, recommendations, or projections are generated.</footer>
+      <footer className="final-disclaimer">Statistics: 2025–26 NBA Regular Season · Contracts: 2026–27 · Incoming 2026 rookies excluded in this pre-draft scenario · No grades, rankings, recommendations, or projections are generated.</footer>
     </main>
   );
 }

@@ -11,6 +11,7 @@ import {
   toggleProtection,
   validateTeamProtections,
 } from "@/lib/protectionLogic";
+import { getPlayerEligibility } from "@/lib/playerEligibility";
 import { calculateRosterSalary } from "@/lib/salaryCalculations";
 import type { Player } from "@/types";
 
@@ -60,6 +61,7 @@ function player(overrides: Partial<Player> = {}): Player {
     advancedStats: null,
     per36Stats: null,
     per100Stats: null,
+    incomingRookie: false,
     expansionEligible: true,
     eligibilityNote: "Under contract.",
     statsSourceTeam: "ATL",
@@ -98,6 +100,13 @@ describe("protection rules", () => {
     );
     expect(validation.valid).toBe(false);
     expect(validation.message).toMatch(/remain available/);
+  });
+
+  it("excludes the incoming draft class in the pre-draft scenario", () => {
+    const rookie = player({ incomingRookie: true, expansionEligible: false });
+    const result = getPlayerEligibility(rookie, HISTORICAL_EXPANSION_RULES);
+    expect(result.eligible).toBe(false);
+    expect(result.reason).toMatch(/before the NBA Draft/);
   });
 });
 

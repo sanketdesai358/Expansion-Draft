@@ -9,6 +9,13 @@ export function getPlayerEligibility(
   player: Player,
   rules: ExpansionRules,
 ): EligibilityResult {
+  if (player.incomingRookie && rules.nbaDraftTiming === "before-nba-draft") {
+    return {
+      eligible: false,
+      reason: "Incoming rookies are excluded because this scenario occurs before the NBA Draft.",
+    };
+  }
+
   if (player.rosterStatus === "TWO_WAY") {
     if (rules.twoWayPlayerTreatment !== "included") {
       return {

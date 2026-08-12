@@ -13,6 +13,7 @@ export const HISTORICAL_EXPANSION_RULES: ExpansionRules = Object.freeze({
   allowUnrestrictedFreeAgents: false,
   restrictedFreeAgentSelectionOutcome: "becomes-unrestricted",
   twoWayPlayerTreatment: "excluded",
+  nbaDraftTiming: "before-nba-draft",
   yearOneExpansionCapPct: 0.66,
   yearTwoExpansionCapPct: 0.75,
   draftSalaryCapTreatment: "informational",
@@ -29,6 +30,6 @@ export const RULE_UNCERTAINTIES = [
   "The NBA has not announced final player-protection rules for a future Seattle or Las Vegas expansion.",
   "How a one-player loss limit would be shared across two simultaneous expansion teams is unconfirmed.",
   "Two-way contracts did not exist in 2004, so historical mode excludes them instead of inventing a rule.",
-  "The future expansion salary-cap percentage, timing, and enforcement mechanism are unconfirmed.",
+  "The future expansion salary-cap percentage and enforcement mechanism are unconfirmed.",
   "Future treatment of restricted free agents, options, and non-guaranteed salary may differ from 2004.",
 ] as const;

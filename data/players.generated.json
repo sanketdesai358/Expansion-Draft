@@ -102,6 +102,7 @@
       "blk": 0.9,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -210,6 +211,7 @@
       "blk": 1.4,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ATL",
@@ -309,6 +311,7 @@
       "blk": 0.5,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ATL",
@@ -399,6 +402,7 @@
       "blk": 0.7,
       "tov": 2.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ATL",
@@ -479,6 +483,7 @@
       "blk": 3,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "No verified 2026-27 contract is available.",
     "statsSourceTeam": "ATL",
@@ -589,6 +594,7 @@
       "blk": 0.4,
       "tov": 1.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ATL",
@@ -688,6 +694,7 @@
       "blk": 0.6,
       "tov": 3.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAC",
@@ -805,6 +812,7 @@
       "blk": 0.6,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ATL",
@@ -876,11 +884,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -995,6 +1005,7 @@
       "blk": 0.6,
       "tov": 4.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ATL",
@@ -1075,6 +1086,7 @@
       "blk": 0.1,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "BKN",
@@ -1167,6 +1179,7 @@
       "blk": 1.1,
       "tov": 1.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ATL",
@@ -1248,6 +1261,7 @@
       "blk": 2.6,
       "tov": 5.1
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "ATL",
@@ -1321,11 +1335,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -1413,6 +1429,7 @@
       "blk": 0.7,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -1503,6 +1520,7 @@
       "blk": 1.6,
       "tov": 1.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ATL",
@@ -1611,6 +1629,7 @@
       "blk": 0.7,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ATL",
@@ -1710,6 +1729,7 @@
       "blk": 1.6,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ATL",
@@ -1790,6 +1810,7 @@
       "blk": 0.9,
       "tov": 3.8
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "ATL",
@@ -1882,6 +1903,7 @@
       "blk": 0.1,
       "tov": 3.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DAL",
@@ -1953,11 +1975,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -2063,6 +2087,7 @@
       "blk": 0.4,
       "tov": 5.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BKN",
@@ -2144,6 +2169,7 @@
       "blk": 1.2,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "BKN",
@@ -2254,6 +2280,7 @@
       "blk": 1.3,
       "tov": 3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BKN",
@@ -2353,6 +2380,7 @@
       "blk": 1.1,
       "tov": 4.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BKN",
@@ -2461,6 +2489,7 @@
       "blk": 0.5,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BKN",
@@ -2569,6 +2598,7 @@
       "blk": 0.6,
       "tov": 3.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BKN",
@@ -2668,6 +2698,7 @@
       "blk": 1.4,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BKN",
@@ -2739,11 +2770,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -2840,6 +2873,7 @@
       "blk": 0.3,
       "tov": 3.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIN",
@@ -2939,6 +2973,7 @@
       "blk": 1.5,
       "tov": 1.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CLE",
@@ -3029,6 +3064,7 @@
       "blk": 0.4,
       "tov": 3.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BKN",
@@ -3100,11 +3136,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -3201,6 +3239,7 @@
       "blk": 0.2,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ORL",
@@ -3291,6 +3330,7 @@
       "blk": 1.2,
       "tov": 2.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BKN",
@@ -3399,6 +3439,7 @@
       "blk": 0.9,
       "tov": 5.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BKN",
@@ -3498,6 +3539,7 @@
       "blk": 0.5,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BKN",
@@ -3533,12 +3575,14 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": true,
     "expansionEligible": false,
-    "eligibilityNote": "Two-way players are excluded in historical mode.",
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
       "NBA player ID and prior-season statistics unmatched.",
-      "No verified 2026-27 salary in the contract import."
+      "No verified 2026-27 salary in the contract import.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -3616,6 +3660,7 @@
       "blk": 3.2,
       "tov": 3.6
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "BOS",
@@ -3717,6 +3762,7 @@
       "blk": 0.2,
       "tov": 1.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BOS",
@@ -3788,11 +3834,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -3898,6 +3946,7 @@
       "blk": 1.9,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BOS",
@@ -3933,12 +3982,14 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": true,
     "expansionEligible": false,
-    "eligibilityNote": "Two-way players are excluded in historical mode.",
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
       "NBA player ID and prior-season statistics unmatched.",
-      "No verified 2026-27 salary in the contract import."
+      "No verified 2026-27 salary in the contract import.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -4044,6 +4095,7 @@
       "blk": 1,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BOS",
@@ -4161,6 +4213,7 @@
       "blk": 0.3,
       "tov": 3.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BOS",
@@ -4278,6 +4331,7 @@
       "blk": 1.3,
       "tov": 1.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BOS",
@@ -4368,6 +4422,7 @@
       "blk": 1.2,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BOS",
@@ -4458,6 +4513,7 @@
       "blk": 0.7,
       "tov": 1.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIN",
@@ -4492,6 +4548,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "No verified 2026-27 contract is available.",
     "statsSourceTeam": null,
@@ -4603,6 +4660,7 @@
       "blk": 2.9,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NYK",
@@ -4720,6 +4778,7 @@
       "blk": 2.6,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BOS",
@@ -4819,6 +4878,7 @@
       "blk": 0.7,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHI",
@@ -4918,6 +4978,7 @@
       "blk": 0.2,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BOS",
@@ -5035,6 +5096,7 @@
       "blk": 1.4,
       "tov": 1.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BOS",
@@ -5143,6 +5205,7 @@
       "blk": 0.6,
       "tov": 0.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BOS",
@@ -5178,6 +5241,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "No verified 2026-27 contract is available.",
     "statsSourceTeam": null,
@@ -5271,6 +5335,7 @@
       "blk": 1.1,
       "tov": 4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHA",
@@ -5342,11 +5407,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -5452,6 +5519,7 @@
       "blk": 0.2,
       "tov": 4.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHA",
@@ -5560,6 +5628,7 @@
       "blk": 0.5,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "HOU",
@@ -5650,6 +5719,7 @@
       "blk": 1.2,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHA",
@@ -5749,6 +5819,7 @@
       "blk": 0.4,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHX",
@@ -5820,11 +5891,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -5930,6 +6003,7 @@
       "blk": 0.4,
       "tov": 3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHA",
@@ -5965,6 +6039,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": null,
@@ -6076,6 +6151,7 @@
       "blk": 0.4,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHA",
@@ -6111,6 +6187,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": null,
@@ -6204,6 +6281,7 @@
       "blk": 1.9,
       "tov": 1.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHA",
@@ -6321,6 +6399,7 @@
       "blk": 1.8,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIN",
@@ -6401,6 +6480,7 @@
       "blk": 2.2,
       "tov": 3.6
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "CHA",
@@ -6493,6 +6573,7 @@
       "blk": 0.2,
       "tov": 1.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHA",
@@ -6592,6 +6673,7 @@
       "blk": 0.7,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHX",
@@ -6700,6 +6782,7 @@
       "blk": 3.3,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHA",
@@ -6808,6 +6891,7 @@
       "blk": 0.5,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHA",
@@ -6907,6 +6991,7 @@
       "blk": 0.6,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHA",
@@ -7006,6 +7091,7 @@
       "blk": 0.4,
       "tov": 4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHA",
@@ -7077,11 +7163,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -7150,11 +7238,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -7242,6 +7332,7 @@
       "blk": 0.8,
       "tov": 1.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHI",
@@ -7332,6 +7423,7 @@
       "blk": 1.8,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHI",
@@ -7367,6 +7459,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": null,
@@ -7478,6 +7571,7 @@
       "blk": 0.7,
       "tov": 5.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHI",
@@ -7568,6 +7662,7 @@
       "blk": 0.9,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHI",
@@ -7667,6 +7762,7 @@
       "blk": 2.4,
       "tov": 3.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHI",
@@ -7720,6 +7816,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -7830,6 +7927,7 @@
       "blk": 0,
       "tov": 0
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHI",
@@ -7929,6 +8027,7 @@
       "blk": 0.4,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIA",
@@ -8037,6 +8136,7 @@
       "blk": 0.8,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHI",
@@ -8136,6 +8236,7 @@
       "blk": 0.3,
       "tov": 4.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHI",
@@ -8170,6 +8271,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": null,
@@ -8272,6 +8374,7 @@
       "blk": 0.3,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHI",
@@ -8371,6 +8474,7 @@
       "blk": 1,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHI",
@@ -8462,6 +8566,7 @@
       "blk": 1.6,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CLE",
@@ -8561,6 +8666,7 @@
       "blk": 0.3,
       "tov": 3.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CLE",
@@ -8678,6 +8784,7 @@
       "blk": 0.4,
       "tov": 3.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CLE",
@@ -8712,6 +8819,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": null,
@@ -8832,6 +8940,7 @@
       "blk": 2.6,
       "tov": 2.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CLE",
@@ -8940,6 +9049,7 @@
       "blk": 1.4,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CLE",
@@ -9039,6 +9149,7 @@
       "blk": 0.7,
       "tov": 2.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CLE",
@@ -9083,6 +9194,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -9175,6 +9287,7 @@
       "blk": 0,
       "tov": 1.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CLE",
@@ -9246,11 +9359,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -9339,6 +9454,7 @@
       "blk": 1.6,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CLE",
@@ -9419,6 +9535,7 @@
       "blk": 0.8,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "CLE",
@@ -9529,6 +9646,7 @@
       "blk": 0.2,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CLE",
@@ -9619,6 +9737,7 @@
       "blk": 1.7,
       "tov": 1.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CLE",
@@ -9699,6 +9818,7 @@
       "blk": 0,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "CLE",
@@ -9809,6 +9929,7 @@
       "blk": 0,
       "tov": 3.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CLE",
@@ -9908,6 +10029,7 @@
       "blk": 0.8,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DAL",
@@ -10016,6 +10138,7 @@
       "blk": 1.3,
       "tov": 3.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DAL",
@@ -10124,6 +10247,7 @@
       "blk": 2.7,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DAL",
@@ -10214,6 +10338,7 @@
       "blk": 4.3,
       "tov": 3.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DAL",
@@ -10294,6 +10419,7 @@
       "blk": 0.8,
       "tov": 1
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "ORL",
@@ -10377,6 +10503,7 @@
       "blk": 0.7,
       "tov": 0.7
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "DAL",
@@ -10469,6 +10596,7 @@
       "blk": 0.7,
       "tov": 1.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DAL",
@@ -10522,6 +10650,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -10614,6 +10743,7 @@
       "blk": 0.4,
       "tov": 3.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DET",
@@ -10713,6 +10843,7 @@
       "blk": 0.6,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DAL",
@@ -10784,11 +10915,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -10886,6 +11019,7 @@
       "blk": 3.9,
       "tov": 2.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DAL",
@@ -11003,6 +11137,7 @@
       "blk": 0.1,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DAL",
@@ -11120,6 +11255,7 @@
       "blk": 1.6,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DAL",
@@ -11219,6 +11355,7 @@
       "blk": 1.2,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MEM",
@@ -11290,11 +11427,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -11345,6 +11484,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -11382,12 +11522,14 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": true,
     "expansionEligible": false,
-    "eligibilityNote": "Two-way players are excluded in historical mode.",
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
       "NBA player ID and prior-season statistics unmatched.",
-      "No verified 2026-27 salary in the contract import."
+      "No verified 2026-27 salary in the contract import.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -11484,6 +11626,7 @@
       "blk": 1.1,
       "tov": 1.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ATL",
@@ -11592,6 +11735,7 @@
       "blk": 0.5,
       "tov": 1.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DEN",
@@ -11636,6 +11780,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -11728,6 +11873,7 @@
       "blk": 0.6,
       "tov": 1.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DEN",
@@ -11845,6 +11991,7 @@
       "blk": 0.4,
       "tov": 1.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DEN",
@@ -11944,6 +12091,7 @@
       "blk": 1.4,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DEN",
@@ -12052,6 +12200,7 @@
       "blk": 0.5,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DEN",
@@ -12142,6 +12291,7 @@
       "blk": 0.3,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DEN",
@@ -12222,6 +12372,7 @@
       "blk": 0,
       "tov": 4.7
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "DEN",
@@ -12314,6 +12465,7 @@
       "blk": 1.7,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DAL",
@@ -12413,6 +12565,7 @@
       "blk": 1.1,
       "tov": 5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DEN",
@@ -12512,6 +12665,7 @@
       "blk": 1,
       "tov": 1.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DEN",
@@ -12583,11 +12737,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -12675,6 +12831,7 @@
       "blk": 0.1,
       "tov": 1.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DEN",
@@ -12774,6 +12931,7 @@
       "blk": 1.9,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DEN",
@@ -12864,6 +13022,7 @@
       "blk": 1.7,
       "tov": 2.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DET",
@@ -12981,6 +13140,7 @@
       "blk": 1.2,
       "tov": 5.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DET",
@@ -13089,6 +13249,7 @@
       "blk": 0,
       "tov": 0.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DET",
@@ -13180,6 +13341,7 @@
       "blk": 0.5,
       "tov": 3.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DET",
@@ -13279,6 +13441,7 @@
       "blk": 0.5,
       "tov": 1.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DET",
@@ -13350,11 +13513,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -13432,6 +13597,7 @@
       "blk": 0.5,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "UTA",
@@ -13524,6 +13690,7 @@
       "blk": 0.7,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIL",
@@ -13604,6 +13771,7 @@
       "blk": 1.4,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "DET",
@@ -13705,6 +13873,7 @@
       "blk": 0.3,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -13795,6 +13964,7 @@
       "blk": 0.8,
       "tov": 1.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DET",
@@ -13903,6 +14073,7 @@
       "blk": 1.3,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAC",
@@ -14011,6 +14182,7 @@
       "blk": 1,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DET",
@@ -14101,6 +14273,7 @@
       "blk": 3.2,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DET",
@@ -14154,6 +14327,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -14246,6 +14420,7 @@
       "blk": 0.5,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIL",
@@ -14337,6 +14512,7 @@
       "blk": 2.2,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DET",
@@ -14371,12 +14547,14 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": true,
     "expansionEligible": false,
-    "eligibilityNote": "Two-way players are excluded in historical mode.",
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
       "NBA player ID and prior-season statistics unmatched.",
-      "No verified 2026-27 salary in the contract import."
+      "No verified 2026-27 salary in the contract import.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -14473,6 +14651,7 @@
       "blk": 2.5,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "GSW",
@@ -14563,6 +14742,7 @@
       "blk": 0.3,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "GSW",
@@ -14653,6 +14833,7 @@
       "blk": 3.4,
       "tov": 1.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "GSW",
@@ -14752,6 +14933,7 @@
       "blk": 0.8,
       "tov": 3.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "GSW",
@@ -14842,6 +15024,7 @@
       "blk": 1.1,
       "tov": 4.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "GSW",
@@ -14932,6 +15115,7 @@
       "blk": 0.9,
       "tov": 2.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "GSW",
@@ -15040,6 +15224,7 @@
       "blk": 0.7,
       "tov": 3.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "GSW",
@@ -15130,6 +15315,7 @@
       "blk": 0.3,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "GSW",
@@ -15229,6 +15415,7 @@
       "blk": 2.3,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "GSW",
@@ -15309,6 +15496,7 @@
       "blk": 0,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "GSW",
@@ -15391,6 +15579,7 @@
       "blk": 1.6,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "GSW",
@@ -15492,6 +15681,7 @@
       "blk": 1,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "GSW",
@@ -15582,6 +15772,7 @@
       "blk": 0.6,
       "tov": 4.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "GSW",
@@ -15691,6 +15882,7 @@
       "blk": 0.3,
       "tov": 1.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "GSW",
@@ -15762,11 +15954,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -15881,6 +16075,7 @@
       "blk": 1.6,
       "tov": 4.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "HOU",
@@ -15971,6 +16166,7 @@
       "blk": 0.8,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "HOU",
@@ -16061,6 +16257,7 @@
       "blk": 0.3,
       "tov": 3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAC",
@@ -16132,11 +16329,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -16233,6 +16432,7 @@
       "blk": 3.3,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "HOU",
@@ -16277,6 +16477,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -16397,6 +16598,7 @@
       "blk": 1.6,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "HOU",
@@ -16514,6 +16716,7 @@
       "blk": 1.3,
       "tov": 1.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "HOU",
@@ -16604,6 +16807,7 @@
       "blk": 0.4,
       "tov": 1.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "HOU",
@@ -16684,6 +16888,7 @@
       "blk": 0.7,
       "tov": 1.2
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "No verified 2026-27 contract is available.",
     "statsSourceTeam": "MIN",
@@ -16785,6 +16990,7 @@
       "blk": 1.2,
       "tov": 4.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "HOU",
@@ -16884,6 +17090,7 @@
       "blk": 0.6,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAL",
@@ -16964,6 +17171,7 @@
       "blk": 0.5,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "No verified 2026-27 contract is available.",
     "statsSourceTeam": "UTA",
@@ -17001,6 +17209,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": null,
@@ -17103,6 +17312,7 @@
       "blk": 1.2,
       "tov": 2.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "HOU",
@@ -17202,6 +17412,7 @@
       "blk": 1.3,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "HOU",
@@ -17319,6 +17530,7 @@
       "blk": 0.9,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "HOU",
@@ -17399,6 +17611,7 @@
       "blk": 0,
       "tov": 0
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "HOU",
@@ -17509,6 +17722,7 @@
       "blk": 0.8,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "IND",
@@ -17608,6 +17822,7 @@
       "blk": 0.2,
       "tov": 3.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "IND",
@@ -17698,6 +17913,7 @@
       "blk": 0.2,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "IND",
@@ -17778,6 +17994,7 @@
       "blk": 0.6,
       "tov": 1.8
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "IND",
@@ -17879,6 +18096,7 @@
       "blk": 1.4,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "IND",
@@ -17959,6 +18177,7 @@
       "blk": 2.1,
       "tov": 2.6
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "IND",
@@ -18051,6 +18270,7 @@
       "blk": 0.6,
       "tov": 3.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "IND",
@@ -18150,6 +18370,7 @@
       "blk": 4.2,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "IND",
@@ -18249,6 +18470,7 @@
       "blk": 0.5,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "IND",
@@ -18348,6 +18570,7 @@
       "blk": 0.7,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHI",
@@ -18428,6 +18651,7 @@
       "blk": 0.6,
       "tov": 2.6
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "IND",
@@ -18520,6 +18744,7 @@
       "blk": 0.6,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CLE",
@@ -18619,6 +18844,7 @@
       "blk": 0.1,
       "tov": 3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "IND",
@@ -18718,6 +18944,7 @@
       "blk": 0.6,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "IND",
@@ -18818,6 +19045,7 @@
       "blk": 0.3,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "IND",
@@ -18926,6 +19154,7 @@
       "blk": 0.5,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "IND",
@@ -18988,6 +19217,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -19061,11 +19291,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -19153,6 +19385,7 @@
       "blk": 2.6,
       "tov": 1.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAC",
@@ -19206,6 +19439,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -19307,6 +19541,7 @@
       "blk": 0.3,
       "tov": 4.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAC",
@@ -19397,6 +19632,7 @@
       "blk": 1.8,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAC",
@@ -19496,6 +19732,7 @@
       "blk": 2.5,
       "tov": 3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAC",
@@ -19576,6 +19813,7 @@
       "blk": 0.3,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "DEN",
@@ -19612,6 +19850,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": null,
@@ -19723,6 +19962,7 @@
       "blk": 1.7,
       "tov": 2.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHI",
@@ -19831,6 +20071,7 @@
       "blk": 0.4,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAC",
@@ -19921,6 +20162,7 @@
       "blk": 0.6,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAC",
@@ -19992,11 +20234,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -20112,6 +20356,7 @@
       "blk": 0.4,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAC",
@@ -20202,6 +20447,7 @@
       "blk": 0.3,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAC",
@@ -20237,12 +20483,14 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": true,
     "expansionEligible": false,
-    "eligibilityNote": "Two-way players are excluded in historical mode.",
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
       "NBA player ID and prior-season statistics unmatched.",
-      "No verified 2026-27 salary in the contract import."
+      "No verified 2026-27 salary in the contract import.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -20339,6 +20587,7 @@
       "blk": 0.5,
       "tov": 1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAL",
@@ -20448,6 +20697,7 @@
       "blk": 3.4,
       "tov": 2.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAC",
@@ -20547,6 +20797,7 @@
       "blk": 0.6,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAL",
@@ -20582,6 +20833,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": null,
@@ -20620,6 +20872,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": null,
@@ -20740,6 +20993,7 @@
       "blk": 0.5,
       "tov": 4.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAL",
@@ -20839,6 +21093,7 @@
       "blk": 0.5,
       "tov": 3.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAL",
@@ -20910,11 +21165,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -20993,6 +21250,7 @@
       "blk": 2.1,
       "tov": 1
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "LAL",
@@ -21094,6 +21352,7 @@
       "blk": 0.3,
       "tov": 4.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHI",
@@ -21193,6 +21452,7 @@
       "blk": 0.9,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAL",
@@ -21292,6 +21552,7 @@
       "blk": 0.3,
       "tov": 3.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "WAS",
@@ -21382,6 +21643,7 @@
       "blk": 0.9,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAL",
@@ -21481,6 +21743,7 @@
       "blk": 0.8,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAL",
@@ -21571,6 +21834,7 @@
       "blk": 1.5,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NOP",
@@ -21679,6 +21943,7 @@
       "blk": 0.7,
       "tov": 5.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAL",
@@ -21769,6 +22034,7 @@
       "blk": 1.5,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "POR",
@@ -21886,6 +22152,7 @@
       "blk": 0.6,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHI",
@@ -22003,6 +22270,7 @@
       "blk": 1.1,
       "tov": 1.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "TOR",
@@ -22120,6 +22388,7 @@
       "blk": 2.9,
       "tov": 5.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "UTA",
@@ -22210,6 +22479,7 @@
       "blk": 0.8,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BKN",
@@ -22309,6 +22579,7 @@
       "blk": 0.3,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DAL",
@@ -22417,6 +22688,7 @@
       "blk": 0.3,
       "tov": 2.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MEM",
@@ -22488,11 +22760,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -22598,6 +22872,7 @@
       "blk": 0.8,
       "tov": 3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MEM",
@@ -22688,6 +22963,7 @@
       "blk": 0.2,
       "tov": 4.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "WAS",
@@ -22778,6 +23054,7 @@
       "blk": 1.7,
       "tov": 3.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MEM",
@@ -22877,6 +23154,7 @@
       "blk": 3.4,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DET",
@@ -22958,6 +23236,7 @@
       "blk": 1,
       "tov": 3.4
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "MEM",
@@ -23041,6 +23320,7 @@
       "blk": 0.5,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "MEM",
@@ -23142,6 +23422,7 @@
       "blk": 0.2,
       "tov": 1.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MEM",
@@ -23241,6 +23522,7 @@
       "blk": 1,
       "tov": 3.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "POR",
@@ -23312,11 +23594,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -23404,6 +23688,7 @@
       "blk": 0.8,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "POR",
@@ -23494,6 +23779,7 @@
       "blk": 0.6,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MEM",
@@ -23602,6 +23888,7 @@
       "blk": 1.4,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "GSW",
@@ -23701,6 +23988,7 @@
       "blk": 0.9,
       "tov": 5.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MEM",
@@ -23791,6 +24079,7 @@
       "blk": 0.5,
       "tov": 0.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MEM",
@@ -23881,6 +24170,7 @@
       "blk": 1.2,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MEM",
@@ -23980,6 +24270,7 @@
       "blk": 0.6,
       "tov": 3.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MEM",
@@ -24088,6 +24379,7 @@
       "blk": 0.6,
       "tov": 3.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MEM",
@@ -24187,6 +24479,7 @@
       "blk": 3.5,
       "tov": 4.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MEM",
@@ -24295,6 +24588,7 @@
       "blk": 1.5,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIA",
@@ -24403,6 +24697,7 @@
       "blk": 1,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIA",
@@ -24502,6 +24797,7 @@
       "blk": 0.4,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIL",
@@ -24592,6 +24888,7 @@
       "blk": 0.3,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIA",
@@ -24691,6 +24988,7 @@
       "blk": 0.8,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIA",
@@ -24790,6 +25088,7 @@
       "blk": 1.1,
       "tov": 5.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIL",
@@ -24890,6 +25189,7 @@
       "blk": 0.9,
       "tov": 1.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIA",
@@ -25007,6 +25307,7 @@
       "blk": 0.9,
       "tov": 3.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIA",
@@ -25097,6 +25398,7 @@
       "blk": 0.4,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIA",
@@ -25159,11 +25461,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -25251,6 +25555,7 @@
       "blk": 0.3,
       "tov": 1.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIA",
@@ -25341,6 +25646,7 @@
       "blk": 0.2,
       "tov": 1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DEN",
@@ -25376,6 +25682,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": null,
@@ -25459,6 +25766,7 @@
       "blk": 5.2,
       "tov": 5.2
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "MIA",
@@ -25578,6 +25886,7 @@
       "blk": 0.2,
       "tov": 1.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIL",
@@ -25649,6 +25958,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -25722,11 +26032,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -25814,6 +26126,7 @@
       "blk": 1.7,
       "tov": 3.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DET",
@@ -25894,6 +26207,7 @@
       "blk": 0.6,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "MIL",
@@ -26013,6 +26327,7 @@
       "blk": 0.1,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIL",
@@ -26103,6 +26418,7 @@
       "blk": 0.5,
       "tov": 3.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIA",
@@ -26193,6 +26509,7 @@
       "blk": 0.6,
       "tov": 2.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIL",
@@ -26273,6 +26590,7 @@
       "blk": 0,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "IND",
@@ -26383,6 +26701,7 @@
       "blk": 0.3,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIA",
@@ -26482,6 +26801,7 @@
       "blk": 2.3,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIA",
@@ -26572,6 +26892,7 @@
       "blk": 0.7,
       "tov": 4.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIL",
@@ -26662,6 +26983,7 @@
       "blk": 0.7,
       "tov": 3.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIL",
@@ -26770,6 +27092,7 @@
       "blk": 2.9,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIL",
@@ -26841,11 +27164,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -26951,6 +27276,7 @@
       "blk": 0.7,
       "tov": 3.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIL",
@@ -27050,6 +27376,7 @@
       "blk": 0.9,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIL",
@@ -27149,6 +27476,7 @@
       "blk": 0.6,
       "tov": 4.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIL",
@@ -27239,6 +27567,7 @@
       "blk": 0.5,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIA",
@@ -27347,6 +27676,7 @@
       "blk": 1.1,
       "tov": 3.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIN",
@@ -27464,6 +27794,7 @@
       "blk": 0.4,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIN",
@@ -27554,6 +27885,7 @@
       "blk": 0.6,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIN",
@@ -27634,6 +27966,7 @@
       "blk": 3.3,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "MIN",
@@ -27698,12 +28031,14 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": true,
     "expansionEligible": false,
-    "eligibilityNote": "No verified 2026-27 contract is available.",
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
       "NBA player ID and prior-season statistics unmatched.",
-      "No verified 2026-27 salary in the contract import."
+      "No verified 2026-27 salary in the contract import.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -27809,6 +28144,7 @@
       "blk": 1.5,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIN",
@@ -27917,6 +28253,7 @@
       "blk": 0.5,
       "tov": 1.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIN",
@@ -28025,6 +28362,7 @@
       "blk": 3.7,
       "tov": 1.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIN",
@@ -28115,6 +28453,7 @@
       "blk": 0.3,
       "tov": 1.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHA",
@@ -28223,6 +28562,7 @@
       "blk": 0.4,
       "tov": 4.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHA",
@@ -28267,6 +28607,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -28349,6 +28690,7 @@
       "blk": 6.6,
       "tov": 1.3
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "MIN",
@@ -28450,6 +28792,7 @@
       "blk": 2.5,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIN",
@@ -28549,6 +28892,7 @@
       "blk": 0.1,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIN",
@@ -28593,6 +28937,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -28675,6 +29020,7 @@
       "blk": 0,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "MIN",
@@ -28776,6 +29122,7 @@
       "blk": 0.4,
       "tov": 0.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NOP",
@@ -28856,6 +29203,7 @@
       "blk": 0.6,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "No verified 2026-27 contract is available.",
     "statsSourceTeam": "ATL",
@@ -28957,6 +29305,7 @@
       "blk": 2.4,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NOP",
@@ -29056,6 +29405,7 @@
       "blk": 0.4,
       "tov": 5.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NOP",
@@ -29164,6 +29514,7 @@
       "blk": 1.7,
       "tov": 4.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NOP",
@@ -29235,6 +29586,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -29317,6 +29669,7 @@
       "blk": 2.1,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "NOP",
@@ -29354,12 +29707,14 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": true,
     "expansionEligible": false,
-    "eligibilityNote": "Two-way players are excluded in historical mode.",
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
       "NBA player ID and prior-season statistics unmatched.",
-      "No verified 2026-27 salary in the contract import."
+      "No verified 2026-27 salary in the contract import.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -29465,6 +29820,7 @@
       "blk": 0.7,
       "tov": 3.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NOP",
@@ -29555,6 +29911,7 @@
       "blk": 0.7,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NOP",
@@ -29645,6 +30002,7 @@
       "blk": 0.7,
       "tov": 3.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NOP",
@@ -29735,6 +30093,7 @@
       "blk": 2.8,
       "tov": 1.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NOP",
@@ -29815,6 +30174,7 @@
       "blk": 1.2,
       "tov": 1.9
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "No verified 2026-27 contract is available.",
     "statsSourceTeam": "LAL",
@@ -29925,6 +30285,7 @@
       "blk": 0.5,
       "tov": 1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NOP",
@@ -30015,6 +30376,7 @@
       "blk": 0.1,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NOP",
@@ -30123,6 +30485,7 @@
       "blk": 0.5,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NOP",
@@ -30222,6 +30585,7 @@
       "blk": 3.7,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NOP",
@@ -30321,6 +30685,7 @@
       "blk": 0.9,
       "tov": 3.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NOP",
@@ -30411,6 +30776,7 @@
       "blk": 1.9,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHI",
@@ -30519,6 +30885,7 @@
       "blk": 0.2,
       "tov": 3.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NYK",
@@ -30609,6 +30976,7 @@
       "blk": 0.3,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NYK",
@@ -30717,6 +31085,7 @@
       "blk": 0.3,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NYK",
@@ -30816,6 +31185,7 @@
       "blk": 0.4,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NYK",
@@ -30915,6 +31285,7 @@
       "blk": 0.8,
       "tov": 3.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NYK",
@@ -31032,6 +31403,7 @@
       "blk": 0.4,
       "tov": 1.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NYK",
@@ -31149,6 +31521,7 @@
       "blk": 1.1,
       "tov": 1.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NYK",
@@ -31239,6 +31612,7 @@
       "blk": 0.4,
       "tov": 1.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NYK",
@@ -31356,6 +31730,7 @@
       "blk": 0.5,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NYK",
@@ -31464,6 +31839,7 @@
       "blk": 1,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NYK",
@@ -31563,6 +31939,7 @@
       "blk": 0.3,
       "tov": 1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NYK",
@@ -31662,6 +32039,7 @@
       "blk": 0.3,
       "tov": 3.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NYK",
@@ -31733,11 +32111,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -31834,6 +32214,7 @@
       "blk": 0.6,
       "tov": 2.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -31942,6 +32323,7 @@
       "blk": 0.8,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -32013,11 +32395,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -32095,6 +32479,7 @@
       "blk": 0.7,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "OKC",
@@ -32187,6 +32572,7 @@
       "blk": 0.6,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -32304,6 +32690,7 @@
       "blk": 3.1,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -32412,6 +32799,7 @@
       "blk": 1.5,
       "tov": 3.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -32529,6 +32917,7 @@
       "blk": 0.5,
       "tov": 3.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -32628,6 +33017,7 @@
       "blk": 0.2,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -32727,6 +33117,7 @@
       "blk": 1.5,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -32761,6 +33152,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": null,
@@ -32854,6 +33246,7 @@
       "blk": 0.3,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -32953,6 +33346,7 @@
       "blk": 0,
       "tov": 7.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -32987,12 +33381,14 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": true,
     "expansionEligible": false,
-    "eligibilityNote": "Two-way players are excluded in historical mode.",
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
       "NBA player ID and prior-season statistics unmatched.",
-      "No verified 2026-27 salary in the contract import."
+      "No verified 2026-27 salary in the contract import.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -33107,6 +33503,7 @@
       "blk": 1.1,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -33169,6 +33566,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -33252,6 +33650,7 @@
       "blk": 0,
       "tov": 8.2
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "ORL",
@@ -33344,6 +33743,7 @@
       "blk": 1.1,
       "tov": 3.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ORL",
@@ -33424,6 +33824,7 @@
       "blk": 0,
       "tov": 4.7
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "ORL",
@@ -33534,6 +33935,7 @@
       "blk": 0.6,
       "tov": 2.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ORL",
@@ -33651,6 +34053,7 @@
       "blk": 0.5,
       "tov": 2.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ORL",
@@ -33741,6 +34144,7 @@
       "blk": 2.9,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ORL",
@@ -33775,12 +34179,14 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": true,
     "expansionEligible": false,
-    "eligibilityNote": "Two-way players are excluded in historical mode.",
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
       "NBA player ID and prior-season statistics unmatched.",
-      "No verified 2026-27 salary in the contract import."
+      "No verified 2026-27 salary in the contract import.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -33895,6 +34301,7 @@
       "blk": 1.2,
       "tov": 4.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ORL",
@@ -33985,6 +34392,7 @@
       "blk": 0.4,
       "tov": 1.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ORL",
@@ -34093,6 +34501,7 @@
       "blk": 0.2,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ORL",
@@ -34183,6 +34592,7 @@
       "blk": 0.5,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ORL",
@@ -34273,6 +34683,7 @@
       "blk": 2.8,
       "tov": 1.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ORL",
@@ -34363,6 +34774,7 @@
       "blk": 1.1,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BOS",
@@ -34471,6 +34883,7 @@
       "blk": 1.1,
       "tov": 2.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ORL",
@@ -34588,6 +35001,7 @@
       "blk": 0.8,
       "tov": 4.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ORL",
@@ -34687,6 +35101,7 @@
       "blk": 0.6,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ORL",
@@ -34795,6 +35210,7 @@
       "blk": 1,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "ORL",
@@ -34894,6 +35310,7 @@
       "blk": 3.1,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHI",
@@ -34993,6 +35410,7 @@
       "blk": 0.3,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHI",
@@ -35083,6 +35501,7 @@
       "blk": 2.5,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "NYK",
@@ -35164,6 +35583,7 @@
       "blk": 0.2,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "POR",
@@ -35283,6 +35703,7 @@
       "blk": 0.8,
       "tov": 0.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CLE",
@@ -35373,6 +35794,7 @@
       "blk": 1.5,
       "tov": 1.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHI",
@@ -35408,6 +35830,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "No verified 2026-27 contract is available.",
     "statsSourceTeam": null,
@@ -35501,6 +35924,7 @@
       "blk": 0.8,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHI",
@@ -35609,6 +36033,7 @@
       "blk": 0.5,
       "tov": 5.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "BOS",
@@ -35717,6 +36142,7 @@
       "blk": 1.8,
       "tov": 4.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHI",
@@ -35816,6 +36242,7 @@
       "blk": 0.5,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHI",
@@ -35906,6 +36333,7 @@
       "blk": 0.3,
       "tov": 2.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MEM",
@@ -35977,11 +36405,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -36078,6 +36508,7 @@
       "blk": 0.8,
       "tov": 4.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAL",
@@ -36158,6 +36589,7 @@
       "blk": 0.4,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "MEM",
@@ -36268,6 +36700,7 @@
       "blk": 1,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHI",
@@ -36376,6 +36809,7 @@
       "blk": 0.7,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHI",
@@ -36457,6 +36891,7 @@
       "blk": 0,
       "tov": 0
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "PHX",
@@ -36576,6 +37011,7 @@
       "blk": 0.3,
       "tov": 2.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHX",
@@ -36693,6 +37129,7 @@
       "blk": 0.4,
       "tov": 4.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHX",
@@ -36810,6 +37247,7 @@
       "blk": 0.3,
       "tov": 2.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHX",
@@ -36901,6 +37339,7 @@
       "blk": 0,
       "tov": 0
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHX",
@@ -37000,6 +37439,7 @@
       "blk": 0.5,
       "tov": 4.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHX",
@@ -37090,6 +37530,7 @@
       "blk": 1.2,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHX",
@@ -37198,6 +37639,7 @@
       "blk": 0.4,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHX",
@@ -37306,6 +37748,7 @@
       "blk": 3.9,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHX",
@@ -37377,11 +37820,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -37460,6 +37905,7 @@
       "blk": 0,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "PHX",
@@ -37561,6 +38007,7 @@
       "blk": 0.2,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAL",
@@ -37669,6 +38116,7 @@
       "blk": 1.8,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHX",
@@ -37759,6 +38207,7 @@
       "blk": 0.7,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "CHA",
@@ -37858,6 +38307,7 @@
       "blk": 1.5,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHX",
@@ -37939,6 +38389,7 @@
       "blk": 0.2,
       "tov": 3.3
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "GSW",
@@ -38049,6 +38500,7 @@
       "blk": 1.5,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHX",
@@ -38148,6 +38600,7 @@
       "blk": 1.1,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "PHX",
@@ -38238,6 +38691,7 @@
       "blk": 2.6,
       "tov": 1.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "OKC",
@@ -38318,6 +38772,7 @@
       "blk": 0.8,
       "tov": 0.5
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "POR",
@@ -38373,6 +38828,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -38474,6 +38930,7 @@
       "blk": 0.9,
       "tov": 5.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "POR",
@@ -38573,6 +39030,7 @@
       "blk": 2.9,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "POR",
@@ -38672,6 +39130,7 @@
       "blk": 0.5,
       "tov": 5.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MEM",
@@ -38752,6 +39211,7 @@
       "blk": 2.2,
       "tov": 0
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "POR",
@@ -38834,6 +39294,7 @@
       "blk": 0.7,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "No verified 2026-27 contract is available.",
     "statsSourceTeam": "NYK",
@@ -38917,6 +39378,7 @@
       "blk": 0,
       "tov": 0
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "BOS",
@@ -39018,6 +39480,7 @@
       "blk": 0.2,
       "tov": 4.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "POR",
@@ -39108,6 +39571,7 @@
       "blk": 0.7,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "IND",
@@ -39216,6 +39680,7 @@
       "blk": 4,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "POR",
@@ -39306,6 +39771,7 @@
       "blk": 0.6,
       "tov": 4.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "POR",
@@ -39423,6 +39889,7 @@
       "blk": 0.2,
       "tov": 4.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "POR",
@@ -39513,6 +39980,7 @@
       "blk": 0.8,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "POR",
@@ -39630,6 +40098,7 @@
       "blk": 0.6,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "POR",
@@ -39729,6 +40198,7 @@
       "blk": 0.6,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "POR",
@@ -39837,6 +40307,7 @@
       "blk": 1.5,
       "tov": 4.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "POR",
@@ -39872,6 +40343,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": null,
@@ -39946,11 +40418,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -40048,6 +40522,7 @@
       "blk": 0.4,
       "tov": 1.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAC",
@@ -40119,11 +40594,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -40211,6 +40688,7 @@
       "blk": 0.2,
       "tov": 3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAC",
@@ -40310,6 +40788,7 @@
       "blk": 0.3,
       "tov": 4.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAC",
@@ -40418,6 +40897,7 @@
       "blk": 3.6,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAC",
@@ -40480,11 +40960,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -40562,6 +41044,7 @@
       "blk": 1.5,
       "tov": 2.6
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "TOR",
@@ -40681,6 +41164,7 @@
       "blk": 2.2,
       "tov": 1.6
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAC",
@@ -40780,6 +41264,7 @@
       "blk": 0.8,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAC",
@@ -40879,6 +41364,7 @@
       "blk": 0.9,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAC",
@@ -40987,6 +41473,7 @@
       "blk": 0.6,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAC",
@@ -41086,6 +41573,7 @@
       "blk": 1.4,
       "tov": 1.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAC",
@@ -41176,6 +41664,7 @@
       "blk": 0.4,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAC",
@@ -41284,6 +41773,7 @@
       "blk": 1.3,
       "tov": 1.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAS",
@@ -41364,6 +41854,7 @@
       "blk": 0.6,
       "tov": 3.2
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "SAS",
@@ -41483,6 +41974,7 @@
       "blk": 0.4,
       "tov": 3.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAS",
@@ -41591,6 +42083,7 @@
       "blk": 0.6,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAS",
@@ -41699,6 +42192,7 @@
       "blk": 0.7,
       "tov": 3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAS",
@@ -41789,6 +42283,7 @@
       "blk": 0.3,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAS",
@@ -41823,12 +42318,14 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": true,
     "expansionEligible": false,
-    "eligibilityNote": "Two-way players are excluded in historical mode.",
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
       "NBA player ID and prior-season statistics unmatched.",
-      "No verified 2026-27 salary in the contract import."
+      "No verified 2026-27 salary in the contract import.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -41897,11 +42394,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -41989,6 +42488,7 @@
       "blk": 0.3,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAS",
@@ -42097,6 +42597,7 @@
       "blk": 0.8,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAS",
@@ -42187,6 +42688,7 @@
       "blk": 0.3,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAS",
@@ -42295,6 +42797,7 @@
       "blk": 2.1,
       "tov": 0.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAS",
@@ -42329,12 +42832,14 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": true,
     "expansionEligible": false,
-    "eligibilityNote": "Two-way players are excluded in historical mode.",
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
       "NBA player ID and prior-season statistics unmatched.",
-      "No verified 2026-27 salary in the contract import."
+      "No verified 2026-27 salary in the contract import.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -42431,6 +42936,7 @@
       "blk": 0.4,
       "tov": 5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAS",
@@ -42502,11 +43008,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -42603,6 +43111,7 @@
       "blk": 0.7,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DET",
@@ -42720,6 +43229,7 @@
       "blk": 5,
       "tov": 3.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "SAS",
@@ -42819,6 +43329,7 @@
       "blk": 1.3,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "TOR",
@@ -42890,11 +43401,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -42972,6 +43485,7 @@
       "blk": 0.5,
       "tov": 3.7
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "No verified 2026-27 contract is available.",
     "statsSourceTeam": "MIL",
@@ -43073,6 +43587,7 @@
       "blk": 1,
       "tov": 3.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "TOR",
@@ -43154,6 +43669,7 @@
       "blk": 0,
       "tov": 3.8
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "TOR",
@@ -43264,6 +43780,7 @@
       "blk": 2.1,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "TOR",
@@ -43354,6 +43871,7 @@
       "blk": 0.3,
       "tov": 1.8
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "TOR",
@@ -43462,6 +43980,7 @@
       "blk": 0.1,
       "tov": 2.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "TOR",
@@ -43561,6 +44080,7 @@
       "blk": 0.5,
       "tov": 1.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "TOR",
@@ -43595,12 +44115,14 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": true,
     "expansionEligible": false,
-    "eligibilityNote": "Two-way players are excluded in historical mode.",
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
       "NBA player ID and prior-season statistics unmatched.",
-      "No verified 2026-27 salary in the contract import."
+      "No verified 2026-27 salary in the contract import.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -43715,6 +44237,7 @@
       "blk": 1.3,
       "tov": 2.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "TOR",
@@ -43805,6 +44328,7 @@
       "blk": 0.4,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "TOR",
@@ -43895,6 +44419,7 @@
       "blk": 0.3,
       "tov": 1.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "TOR",
@@ -43985,6 +44510,7 @@
       "blk": 1.4,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "MIN",
@@ -44019,6 +44545,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "No verified 2026-27 contract is available.",
     "statsSourceTeam": null,
@@ -44112,6 +44639,7 @@
       "blk": 0.5,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "TOR",
@@ -44229,6 +44757,7 @@
       "blk": 2.1,
       "tov": 3.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "TOR",
@@ -44319,6 +44848,7 @@
       "blk": 2.2,
       "tov": 2.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "TOR",
@@ -44399,6 +44929,7 @@
       "blk": 1.1,
       "tov": 5.6
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "NYK",
@@ -44509,6 +45040,7 @@
       "blk": 1.1,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "UTA",
@@ -44589,6 +45121,7 @@
       "blk": 0.3,
       "tov": 0.8
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "UTA",
@@ -44681,6 +45214,7 @@
       "blk": 0.3,
       "tov": 3.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "UTA",
@@ -44780,6 +45314,7 @@
       "blk": 0.7,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "UTA",
@@ -44851,11 +45386,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -44933,6 +45470,7 @@
       "blk": 0,
       "tov": 1.8
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "No verified 2026-27 contract is available.",
     "statsSourceTeam": "SAS",
@@ -45034,6 +45572,7 @@
       "blk": 0.6,
       "tov": 4.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "UTA",
@@ -45151,6 +45690,7 @@
       "blk": 2.2,
       "tov": 3.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "UTA",
@@ -45250,6 +45790,7 @@
       "blk": 2.1,
       "tov": 1.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAL",
@@ -45340,6 +45881,7 @@
       "blk": 1.6,
       "tov": 1.4
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "UTA",
@@ -45439,6 +45981,7 @@
       "blk": 0.6,
       "tov": 1.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "HOU",
@@ -45538,6 +46081,7 @@
       "blk": 0.9,
       "tov": 4.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "UTA",
@@ -45628,6 +46172,7 @@
       "blk": 0.4,
       "tov": 4.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "UTA",
@@ -45727,6 +46272,7 @@
       "blk": 1,
       "tov": 3.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "UTA",
@@ -45835,6 +46381,7 @@
       "blk": 0.7,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "UTA",
@@ -45888,6 +46435,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -45943,6 +46491,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": null,
@@ -45980,6 +46529,7 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": null,
@@ -46063,6 +46613,7 @@
       "blk": 0.8,
       "tov": 1.2
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "NOP",
@@ -46136,11 +46687,13 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
-    "expansionEligible": true,
-    "eligibilityNote": "Under a verified standard contract for 2026-27.",
+    "incomingRookie": true,
+    "expansionEligible": false,
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
-      "NBA player ID and prior-season statistics unmatched."
+      "NBA player ID and prior-season statistics unmatched.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -46237,6 +46790,7 @@
       "blk": 3.4,
       "tov": 2.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "WAS",
@@ -46336,6 +46890,7 @@
       "blk": 2.5,
       "tov": 3.1
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "WAS",
@@ -46426,6 +46981,7 @@
       "blk": 1.7,
       "tov": 2.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "WAS",
@@ -46525,6 +47081,7 @@
       "blk": 0.3,
       "tov": 3.9
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "WAS",
@@ -46615,6 +47172,7 @@
       "blk": 1,
       "tov": 2.3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "WAS",
@@ -46705,6 +47263,7 @@
       "blk": 1.7,
       "tov": 2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "LAL",
@@ -46739,12 +47298,14 @@
     "advancedStats": null,
     "per36Stats": null,
     "per100Stats": null,
+    "incomingRookie": true,
     "expansionEligible": false,
-    "eligibilityNote": "Two-way players are excluded in historical mode.",
+    "eligibilityNote": "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft.",
     "statsSourceTeam": null,
     "dataQualityNotes": [
       "NBA player ID and prior-season statistics unmatched.",
-      "No verified 2026-27 salary in the contract import."
+      "No verified 2026-27 salary in the contract import.",
+      "Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario."
     ]
   },
   {
@@ -46823,6 +47384,7 @@
       "blk": 1.1,
       "tov": 1.8
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "WAS",
@@ -46906,6 +47468,7 @@
       "blk": 0.9,
       "tov": 3.8
     },
+    "incomingRookie": false,
     "expansionEligible": false,
     "eligibilityNote": "Two-way players are excluded in historical mode.",
     "statsSourceTeam": "WAS",
@@ -47007,6 +47570,7 @@
       "blk": 1.5,
       "tov": 1.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "WAS",
@@ -47115,6 +47679,7 @@
       "blk": 0.3,
       "tov": 3.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "DAL",
@@ -47214,6 +47779,7 @@
       "blk": 1.4,
       "tov": 4.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "WAS",
@@ -47331,6 +47897,7 @@
       "blk": 0.2,
       "tov": 4.5
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "WAS",
@@ -47439,6 +48006,7 @@
       "blk": 0.6,
       "tov": 3
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "WAS",
@@ -47538,6 +48106,7 @@
       "blk": 2.2,
       "tov": 4.2
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "WAS",
@@ -47646,6 +48215,7 @@
       "blk": 0.3,
       "tov": 2.7
     },
+    "incomingRookie": false,
     "expansionEligible": true,
     "eligibilityNote": "Under a verified standard contract for 2026-27.",
     "statsSourceTeam": "WAS",

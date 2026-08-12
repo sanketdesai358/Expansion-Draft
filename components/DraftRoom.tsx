@@ -203,7 +203,7 @@ export function DraftRoom({
           {viewMode === "players" && <PlayerTable players={availablePlayers} rateMode={rateMode} sortKey={sortKey} sortDirection={sortDirection} onSort={setSort} onOpen={openPlayer} />}
           {viewMode === "teams" && <TeamAvailability teams={teams} players={availablePlayers} lostTeams={core.teamsWithPlayerLost} onTeam={(teamCode) => { setTeamFilter(teamCode); setViewMode("players"); }} />}
           {viewMode === "history" && <DraftHistory core={core} playerMap={playerMap} onOpen={openPlayer} onUndo={undo} />}
-          <div className="table-footer"><span>Statistics: 2025–26 NBA Regular Season · Contracts: 2026–27, as of Aug. 9, 2026</span><span>NBA Stats / Spotrac-derived local imports</span></div>
+          <div className="table-footer"><span>Statistics: 2025–26 NBA Regular Season · Contracts: 2026–27, as of Aug. 9, 2026</span><span>Pre-draft pool · Incoming 2026 rookies excluded</span></div>
         </section>
 
         <section className={`detail-column ${mobileTab === "player" ? "mobile-active" : ""}`}><PlayerDetail player={selectedPlayer} disabledReason={selectedPlayer ? validateSelection(core, selectedPlayer, rules) : null} onSelect={requestSelection} onClose={() => { setSelectedPlayer(null); setMobileTab("players"); }} /></section>

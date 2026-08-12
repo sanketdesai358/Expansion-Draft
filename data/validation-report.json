@@ -1,17 +1,19 @@
 {
-  "generatedAt": "2026-08-12T04:20:56.699Z",
+  "generatedAt": "2026-08-12T13:27:47.855Z",
   "rosterAsOf": "2026-08-09",
   "statisticsSeason": "2025-26",
   "contractSeason": "2026-27",
   "sources": {
     "rostersAndContracts": "Spotrac-derived local export",
     "traditionalAndAdvancedStatistics": "NBA Stats via nba_api local export",
-    "gamesStartedSupplement": "Basketball-Reference-derived local export matched by NBA ID"
+    "gamesStartedSupplement": "Basketball-Reference-derived local export matched by NBA ID",
+    "incomingRookieClassification": "https://www.nba.com/news/2026-nba-draft-order"
   },
   "counts": {
     "teamsLoaded": 30,
     "playersLoaded": 520,
-    "expansionEligiblePlayers": 433,
+    "expansionEligiblePlayers": 396,
+    "incomingRookiesExcluded": 50,
     "playersWithNbaIds": 436,
     "playersWithStats": 436,
     "playersWithContracts": 433,
@@ -440,6 +442,308 @@
       "id": "spotrac:108435",
       "name": "Felix Okpara",
       "team": "WAS"
+    }
+  ],
+  "excludedIncomingRookies": [
+    {
+      "pick": 1,
+      "id": "spotrac:107917",
+      "name": "AJ Dybantsa",
+      "team": "WAS"
+    },
+    {
+      "pick": 2,
+      "id": "spotrac:107918",
+      "name": "Darryn Peterson",
+      "team": "UTA"
+    },
+    {
+      "pick": 3,
+      "id": "spotrac:107919",
+      "name": "Cameron Boozer",
+      "team": "MEM"
+    },
+    {
+      "pick": 4,
+      "id": "spotrac:107920",
+      "name": "Caleb Wilson",
+      "team": "CHI"
+    },
+    {
+      "pick": 5,
+      "id": "spotrac:107921",
+      "name": "Keaton Wagler",
+      "team": "LAC"
+    },
+    {
+      "pick": 6,
+      "id": "spotrac:107925",
+      "name": "Mikel Brown Jr.",
+      "team": "BKN"
+    },
+    {
+      "pick": 7,
+      "id": "spotrac:107922",
+      "name": "Darius Acuff Jr.",
+      "team": "SAC"
+    },
+    {
+      "pick": 8,
+      "id": "spotrac:107923",
+      "name": "Kingston Flemings",
+      "team": "ATL"
+    },
+    {
+      "pick": 9,
+      "id": "spotrac:107942",
+      "name": "Morez Johnson Jr.",
+      "team": "DAL"
+    },
+    {
+      "pick": 10,
+      "id": "spotrac:107926",
+      "name": "Brayden Burries",
+      "team": "MIL"
+    },
+    {
+      "pick": 11,
+      "id": "spotrac:98632",
+      "name": "Yaxel Lendeborg",
+      "team": "GSW"
+    },
+    {
+      "pick": 12,
+      "id": "spotrac:107930",
+      "name": "Aday Mara",
+      "team": "OKC"
+    },
+    {
+      "pick": 13,
+      "id": "spotrac:107924",
+      "name": "Nate Ament",
+      "team": "MIL"
+    },
+    {
+      "pick": 14,
+      "id": "spotrac:107931",
+      "name": "Hannes Steinbach",
+      "team": "CHA"
+    },
+    {
+      "pick": 15,
+      "id": "spotrac:107941",
+      "name": "Dailyn Swain",
+      "team": "CHI"
+    },
+    {
+      "pick": 16,
+      "id": "spotrac:107939",
+      "name": "Bennett Stirtz",
+      "team": "OKC"
+    },
+    {
+      "pick": 17,
+      "id": "spotrac:107946",
+      "name": "Ebuka Okorie",
+      "team": "DET"
+    },
+    {
+      "pick": 18,
+      "id": "spotrac:107935",
+      "name": "Christian Anderson",
+      "team": "CHA"
+    },
+    {
+      "pick": 19,
+      "id": "spotrac:107944",
+      "name": "Allen Graves",
+      "team": "TOR"
+    },
+    {
+      "pick": 20,
+      "id": "spotrac:107936",
+      "name": "Jayden Quaintance",
+      "team": "SAS"
+    },
+    {
+      "pick": 21,
+      "id": "spotrac:107927",
+      "name": "Karim Lopez",
+      "team": "MEM"
+    },
+    {
+      "pick": 22,
+      "id": "spotrac:98628",
+      "name": "Labaron Philon Jr.",
+      "team": "PHI"
+    },
+    {
+      "pick": 23,
+      "id": "spotrac:107954",
+      "name": "Zuby Ejiofor",
+      "team": "ATL"
+    },
+    {
+      "pick": 24,
+      "id": "spotrac:107940",
+      "name": "Cameron Carr",
+      "team": "LAL"
+    },
+    {
+      "pick": 25,
+      "id": "spotrac:107961",
+      "name": "Sergio de Larrea",
+      "team": "DAL"
+    },
+    {
+      "pick": 26,
+      "id": "spotrac:107959",
+      "name": "Tarris Reed Jr.",
+      "team": "SAS"
+    },
+    {
+      "pick": 27,
+      "id": "spotrac:107933",
+      "name": "Chris Cenac Jr.",
+      "team": "BOS"
+    },
+    {
+      "pick": 28,
+      "id": "spotrac:107951",
+      "name": "Joshua Jefferson",
+      "team": "BKN"
+    },
+    {
+      "pick": 29,
+      "id": "spotrac:91783",
+      "name": "Alex Karaban",
+      "team": "SAC"
+    },
+    {
+      "pick": 30,
+      "id": "spotrac:107938",
+      "name": "Koa Peat",
+      "team": "PHX"
+    },
+    {
+      "pick": 31,
+      "id": "spotrac:108556",
+      "name": "Bruce Thornton",
+      "team": "HOU"
+    },
+    {
+      "pick": 33,
+      "id": "spotrac:107937",
+      "name": "Isaiah Evans",
+      "team": "MIN"
+    },
+    {
+      "pick": 34,
+      "id": "spotrac:107945",
+      "name": "Meleek Thomas",
+      "team": "CLE"
+    },
+    {
+      "pick": 35,
+      "id": "spotrac:91785",
+      "name": "Trevon Brazile",
+      "team": "DEN"
+    },
+    {
+      "pick": 36,
+      "id": "spotrac:108427",
+      "name": "Baba Miller",
+      "team": "LAC"
+    },
+    {
+      "pick": 37,
+      "id": "spotrac:107964",
+      "name": "Ryan Conwell",
+      "team": "MIA"
+    },
+    {
+      "pick": 40,
+      "id": "spotrac:108431",
+      "name": "Dillon Mitchell",
+      "team": "BOS"
+    },
+    {
+      "pick": 41,
+      "id": "spotrac:108557",
+      "name": "Otega Oweh",
+      "team": "OKC"
+    },
+    {
+      "pick": 42,
+      "id": "spotrac:108433",
+      "name": "Ja'Kobi Gillespie",
+      "team": "SAS"
+    },
+    {
+      "pick": 43,
+      "id": "spotrac:108558",
+      "name": "Tyler Bilodeau",
+      "team": "BKN"
+    },
+    {
+      "pick": 44,
+      "id": "spotrac:108559",
+      "name": "Maliq Brown",
+      "team": "SAS"
+    },
+    {
+      "pick": 45,
+      "id": "spotrac:108434",
+      "name": "Emanuel Sharp",
+      "team": "SAC"
+    },
+    {
+      "pick": 46,
+      "id": "spotrac:108435",
+      "name": "Felix Okpara",
+      "team": "WAS"
+    },
+    {
+      "pick": 48,
+      "id": "spotrac:108560",
+      "name": "Tobi Lawal",
+      "team": "DAL"
+    },
+    {
+      "pick": 50,
+      "id": "spotrac:108429",
+      "name": "Jaden Bradley",
+      "team": "TOR"
+    },
+    {
+      "pick": 51,
+      "id": "spotrac:108436",
+      "name": "Izaiyah Nelson",
+      "team": "ORL"
+    },
+    {
+      "pick": 52,
+      "id": "spotrac:107947",
+      "name": "Henri Veesaar",
+      "team": "ATL"
+    },
+    {
+      "pick": 53,
+      "id": "spotrac:108561",
+      "name": "Ugonna Onyenso",
+      "team": "DET"
+    },
+    {
+      "pick": 55,
+      "id": "spotrac:108563",
+      "name": "Nick Martinelli",
+      "team": "LAC"
+    },
+    {
+      "pick": 58,
+      "id": "spotrac:108566",
+      "name": "Jaron Pierre Jr.",
+      "team": "NOP"
     }
   ]
 }

@@ -163,7 +163,7 @@ export function ProtectionBoard({
               </tbody>
             </table>
           </div>
-          <p className="source-footnote">Contract roster as of Aug. 9, 2026. Two-way players and players without a verified 2026–27 standard contract are excluded in historical mode.</p>
+          <p className="source-footnote">Pre-draft scenario. Incoming 2026 rookies, two-way players, and players without a verified 2026–27 standard contract are excluded.</p>
         </section>
       </div>
     </main>

@@ -25,9 +25,10 @@ const sourcePaths = {
     workspaceRoot,
     "nba-contract-value-analyzer/public/data/players.json",
   ),
+  incomingRookies: path.join(projectRoot, "data/incoming-rookies-2026.json"),
 };
 
-const [rosters, totalsRaw, advancedRaw, per100Raw, referenceStats] = await Promise.all(
+const [rosters, totalsRaw, advancedRaw, per100Raw, referenceStats, incomingRookieReference] = await Promise.all(
   Object.values(sourcePaths).map(async (sourcePath) =>
     JSON.parse(await readFile(sourcePath, "utf8")),
   ),
@@ -48,6 +49,13 @@ function normalizeName(name) {
     .replace(/\b(jr|sr|ii|iii|iv)\b/g, "")
     .replace(/[^a-z0-9]/g, "");
 }
+
+const incomingRookieNames = new Set(
+  incomingRookieReference.players.map((player) => normalizeName(player.name)),
+);
+const incomingRookiePickByName = new Map(
+  incomingRookieReference.players.map((player) => [normalizeName(player.name), player.pick]),
+);
 
 function round(value, digits = 1) {
   if (value === null || value === undefined || !Number.isFinite(Number(value))) return 0;
@@ -192,11 +200,13 @@ for (const team of rosters) {
       notes: year.notes ?? null,
     }));
     const currentYear = schedule.find((year) => year.season === currentSeason);
+    const incomingRookie = incomingRookieNames.has(normalizeName(rosterPlayer.name));
     const expansionEligible =
-      rosterPlayer.rosterStatus === "STANDARD" && Boolean(currentYear?.salary);
+      rosterPlayer.rosterStatus === "STANDARD" && Boolean(currentYear?.salary) && !incomingRookie;
     const dataQualityNotes = [];
     if (!nbaPlayerId) dataQualityNotes.push("NBA player ID and prior-season statistics unmatched.");
     if (!currentYear?.salary) dataQualityNotes.push("No verified 2026-27 salary in the contract import.");
+    if (incomingRookie) dataQualityNotes.push("Member of the incoming 2026 NBA Draft class; excluded from the pre-draft scenario.");
 
     players.push({
       id: nbaPlayerId ? `nba:${nbaPlayerId}` : `spotrac:${rosterPlayer.spotracId}`,
@@ -225,10 +235,13 @@ for (const team of rosters) {
       advancedStats: advancedStats(advanced),
       per36Stats: per36Stats(total),
       per100Stats: per100Stats(per100),
+      incomingRookie,
       expansionEligible,
       eligibilityNote: expansionEligible
         ? "Under a verified standard contract for 2026-27."
-        : rosterPlayer.rosterStatus === "TWO_WAY"
+        : incomingRookie
+          ? "Incoming 2026 draftee; excluded because this scenario occurs before the NBA Draft."
+          : rosterPlayer.rosterStatus === "TWO_WAY"
           ? "Two-way players are excluded in historical mode."
           : "No verified 2026-27 contract is available.",
       statsSourceTeam: total?.TEAM_ABBREVIATION ?? null,
@@ -261,11 +274,13 @@ const validation = {
     rostersAndContracts: "Spotrac-derived local export",
     traditionalAndAdvancedStatistics: "NBA Stats via nba_api local export",
     gamesStartedSupplement: "Basketball-Reference-derived local export matched by NBA ID",
+    incomingRookieClassification: incomingRookieReference.source,
   },
   counts: {
     teamsLoaded: teams.length,
     playersLoaded: players.length,
     expansionEligiblePlayers: players.filter((player) => player.expansionEligible).length,
+    incomingRookiesExcluded: players.filter((player) => player.incomingRookie).length,
     playersWithNbaIds: players.filter((player) => player.nbaPlayerId !== null).length,
     playersWithStats: players.filter((player) => player.traditionalStats !== null).length,
     playersWithContracts: players.filter((player) => player.contract.currentSalary > 0).length,
@@ -277,6 +292,15 @@ const validation = {
   unmatchedPlayers: players
     .filter((player) => player.nbaPlayerId === null)
     .map((player) => ({ id: player.id, name: player.name, team: player.teamCode })),
+  excludedIncomingRookies: players
+    .filter((player) => player.incomingRookie)
+    .map((player) => ({
+      pick: incomingRookiePickByName.get(normalizeName(player.name)) ?? null,
+      id: player.id,
+      name: player.name,
+      team: player.teamCode,
+    }))
+    .sort((a, b) => (a.pick ?? 999) - (b.pick ?? 999)),
 };
 
 await mkdir(path.join(projectRoot, "data"), { recursive: true });
