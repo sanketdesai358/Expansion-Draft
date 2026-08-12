@@ -81,7 +81,7 @@ describe("protection rules", () => {
     expect(defaultProtectedIdsForTeam(roster, HISTORICAL_EXPANSION_RULES)).toHaveLength(8);
   });
 
-  it("uses the curated defaults for Atlanta, Boston, and Brooklyn", () => {
+  it("uses the curated defaults for all manually set teams", () => {
     const protections = buildDefaultProtectionMap(
       currentPlayers,
       HISTORICAL_EXPANSION_RULES,
@@ -120,6 +120,36 @@ describe("protection rules", () => {
         "Keon Ellis",
         "Michael Porter Jr.",
         "Nolan Traore",
+      ],
+      CHA: [
+        "Brandon Miller",
+        "Coby White",
+        "Grayson Allen",
+        "Kon Knueppel",
+        "Liam McNeeley",
+        "Moussa Diabate",
+        "Naz Reid",
+        "Tidjane Salaun",
+      ],
+      CHI: [
+        "Isaac Okoro",
+        "Josh Giddey",
+        "Leonard Miller",
+        "Matas Buzelis",
+        "Nicolas Claxton",
+        "Noa Essengue",
+        "Norman Powell",
+        "Rob Dillingham",
+      ],
+      CLE: [
+        "Dennis Schröder",
+        "Donovan Mitchell",
+        "Evan Mobley",
+        "Jarrett Allen",
+        "Jaylon Tyson",
+        "Max Strus",
+        "Sam Merrill",
+        "Tyrese Proctor",
       ],
     };
 

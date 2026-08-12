@@ -41,6 +41,36 @@ export const DEFAULT_PROTECTION_OVERRIDES: Readonly<
     "nba:1629008", // Michael Porter Jr.
     "nba:1642849", // Nolan Traore
   ],
+  CHA: [
+    "nba:1641706", // Brandon Miller
+    "nba:1629632", // Coby White
+    "nba:1628960", // Grayson Allen
+    "nba:1642851", // Kon Knueppel
+    "nba:1642862", // Liam McNeeley
+    "nba:1631217", // Moussa Diabate
+    "nba:1629675", // Naz Reid
+    "nba:1642275", // Tidjane Salaun
+  ],
+  CHI: [
+    "nba:1630171", // Isaac Okoro
+    "nba:1630581", // Josh Giddey
+    "nba:1631159", // Leonard Miller
+    "nba:1641824", // Matas Buzelis
+    "spotrac:31590", // Nicolas Claxton
+    "nba:1642855", // Noa Essengue
+    "nba:1626181", // Norman Powell
+    "nba:1642265", // Rob Dillingham
+  ],
+  CLE: [
+    "nba:203471", // Dennis Schröder
+    "nba:1628378", // Donovan Mitchell
+    "nba:1630596", // Evan Mobley
+    "nba:1628386", // Jarrett Allen
+    "nba:1642281", // Jaylon Tyson
+    "nba:1629622", // Max Strus
+    "nba:1630241", // Sam Merrill
+    "nba:1642878", // Tyrese Proctor
+  ],
 };
 
 export interface ProtectionValidation {
