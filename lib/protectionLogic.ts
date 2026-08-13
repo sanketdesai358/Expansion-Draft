@@ -111,6 +111,16 @@ export const DEFAULT_PROTECTION_OVERRIDES: Readonly<
     "nba:203500", // Steven Adams
     "nba:1631106", // Tari Eason
   ],
+  IND: [
+    "nba:1630174", // Aaron Nesmith
+    "nba:1629614", // Andrew Nembhard
+    "nba:1627826", // Ivica Zubac
+    "nba:1641716", // Jarace Walker
+    "nba:1626162", // Kelly Oubre Jr.
+    "nba:1627783", // Pascal Siakam
+    "nba:204456", // T.J. McConnell
+    "spotrac:70654", // Tyrese Haliburton
+  ],
   MEM: [
     "nba:1642285", // Cam Spencer
     "nba:1642907", // Cedric Coward

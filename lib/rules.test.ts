@@ -191,6 +191,16 @@ describe("protection rules", () => {
         "Steven Adams",
         "Tari Eason",
       ],
+      IND: [
+        "Aaron Nesmith",
+        "Andrew Nembhard",
+        "Ivica Zubac",
+        "Jarace Walker",
+        "Kelly Oubre Jr.",
+        "Pascal Siakam",
+        "T.J. McConnell",
+        "Tyrese Haliburton",
+      ],
       MEM: [
         "Cam Spencer",
         "Cedric Coward",
