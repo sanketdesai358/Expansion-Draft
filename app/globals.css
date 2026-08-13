@@ -676,6 +676,87 @@ button:disabled {
   cursor: pointer;
 }
 
+.rules-overview {
+  border: 1px solid var(--line);
+  margin-top: 34px;
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.rules-overview-heading {
+  display: grid;
+  grid-template-columns: minmax(240px, 1fr) minmax(280px, 1.4fr);
+  align-items: end;
+  gap: 8px 32px;
+  border-bottom: 1px solid var(--line);
+  padding: 25px 30px;
+}
+
+.rules-overview-heading .eyebrow {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--orange-dark);
+}
+
+.rules-overview-heading h2 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: -0.04em;
+}
+
+.rules-overview-heading > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.rules-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rules-overview-grid li {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 12px;
+  min-height: 145px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 23px 20px;
+}
+
+.rules-overview-grid li:nth-child(3n) {
+  border-right: 0;
+}
+
+.rules-overview-grid li:nth-last-child(-n + 3) {
+  border-bottom: 0;
+}
+
+.rules-overview-grid li > span {
+  color: var(--orange-dark);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+}
+
+.rules-overview-grid strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.rules-overview-grid p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
 .rules-note {
   display: grid;
   grid-template-columns: 140px 1fr auto;
@@ -2518,6 +2599,27 @@ button:disabled {
   .text-button {
     right: 26px;
     left: 26px;
+  }
+
+  .rules-overview-heading {
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+
+  .rules-overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rules-overview-grid li,
+  .rules-overview-grid li:nth-child(3n),
+  .rules-overview-grid li:nth-last-child(-n + 3) {
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .rules-overview-grid li:last-child {
+    border-bottom: 0;
   }
 
   .rules-note {

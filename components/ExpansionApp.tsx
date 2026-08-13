@@ -297,6 +297,21 @@ export function ExpansionApp({ players, teams }: ExpansionAppProps) {
               <button className="button button-outline button-wide" onClick={() => { setProtectedByTeam(emptyProtectionMap(teams)); setPhase("protections"); }}>OPEN PROTECTION BOARD →</button>
             </article>
           </div>
+          <section className="rules-overview" aria-labelledby="rules-overview-title">
+            <div className="rules-overview-heading">
+              <p className="eyebrow"><span /> THE BASICS</p>
+              <h2 id="rules-overview-title">How the expansion draft works</h2>
+              <p>This simulator uses the NBA&apos;s 2004 Charlotte expansion framework as its historical model.</p>
+            </div>
+            <ol className="rules-overview-grid">
+              <li><span>01</span><div><strong>Teams protect eight</strong><p>Each existing team shields eight eligible players and must leave at least one available.</p></div></li>
+              <li><span>02</span><div><strong>Build the player pool</strong><p>Every eligible player who is not protected becomes available to the expansion team.</p></div></li>
+              <li><span>03</span><div><strong>One player per team</strong><p>Once you select a player, that player&apos;s former team cannot lose anyone else.</p></div></li>
+              <li><span>04</span><div><strong>Draft at least 14</strong><p>Your expansion roster must contain a minimum of 14 selected players.</p></div></li>
+              <li><span>05</span><div><strong>RFAs are eligible</strong><p>Restricted free agents are in the pool; if selected, they become unrestricted free agents.</p></div></li>
+              <li><span>06</span><div><strong>This happens pre-draft</strong><p>Incoming 2026 rookies, unrestricted free agents, and two-way players are excluded.</p></div></li>
+            </ol>
+          </section>
         </section>
       </main>
     );

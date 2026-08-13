@@ -12,6 +12,9 @@ test("server-renders the scenario selection page first", async () => {
   assert.match(html, /How do you want to build the pool/);
   assert.match(html, /START WITH DEFAULT PROTECTIONS/);
   assert.match(html, /OPEN PROTECTION BOARD/);
+  assert.match(html, /How the expansion draft works/);
+  assert.match(html, /Teams protect eight/);
+  assert.match(html, /Draft at least 14/);
   assert.doesNotMatch(html, /Twenty-one manually set teams/);
   assert.doesNotMatch(html, /HISTORICAL MODE/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/i);
